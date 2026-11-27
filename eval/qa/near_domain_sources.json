@@ -1,0 +1,182 @@
+[
+ {
+  "topic": "type2_diabetes",
+  "pmcid": "PMC6949313",
+  "title": "Renal status in elderly patients with type 2 diabetes",
+  "passage": "In patients with A1 + A2 and G3a + G3b + G4, clinical profiles of each group were compared (Table 3). There were significantly more women in Group 3 than Group 1 (male/female ratio, 34/38 vs. 22/4, p < 0.0001). The average disease duration in Group 3 was significantly longer than those observed in Groups 1 and 2 (15.2 ± 7.1 years vs. 10.4 ± 4.8 years, p < 0.0001, vs. 12.7 ± 6.0 years, p = 0.0330). The frequency of retinopathy in Group 3 was significantly lower than that in Group 2 (19.4% vs. 33.9%, p = 0.0041). The frequency of CHD in Group 3 was significantly higher than those in Groups 1 and 2 (31.9% vs. 11.5%, p = 0.0256, vs. 9.7%, p < 0.0001). The frequencies of CVD and PAD in Group 3 were significantly higher than those in Group 1 (22.2% vs. 7.7%, p < 0.001, 11.1% vs. 3.8%, p = 0.0482). The frequency of CHD, CVD, and PAD as manifestations of macroangiopathy was significantly higher in Group 3 compared to those in Groups 1 and 2 (65.3% vs. 23.1%, p < 0.0001, vs. 27.4%, p < 0.0001)."
+ },
+ {
+  "topic": "type2_diabetes",
+  "pmcid": "PMC10318084",
+  "title": "Causal associations between cardiorespiratory fitness and type 2 diabetes",
+  "passage": "Using the 160-SNP instrumental variable for fitness (157 SNPs including proxies with both fitness and type 2 diabetes GWAS results), we performed a two-sample inverse variance weighted (IVW) MR analysis to assess the potential causal effect of fitness on risk of developing type 2 diabetes (Table 1). We observed a nominally significant association between higher fitness and lower risk of type 2 diabetes (OR = 0.97 per 1-unit higher genetically predicted fitness in ml O2·min−1·kg−1 FFM, 95% CI: 0.94–1.00; p = 0.086); however, there was evidence of significant heterogeneity (Cochran’s Q p-value < 0.001), potentially indicating horizontal pleiotropy (Supplementary Table 6). Therefore, we removed variants identified as outliers using the Radial method (see Methods) resulting in a filtered score containing 126 variants, for which we observed a significant and directionally consistent causal association between fitness and type 2 diabetes; 1-SD higher genetically predicted fitness was associated with an 11% (95% CI: 4-18%; p = 0.005) lower risk of developing type 2 diabetes (Fig. 3), with no evidence of heterogeneity (Cochran’s Q p-value = 0.686). A series of sensitivity analyses were conducted such as MR Egger and weighted median models. The result was consistent using the MR-PRESSO method and also supported by one-sample MR analysis using the optimised genetic instrument as a proxy for fitness in an analysis of association with prevalent type 2 diabetes in UK Biobank (Supplementary Table 6)."
+ },
+ {
+  "topic": "type2_diabetes",
+  "pmcid": "PMC6351536",
+  "title": "Microbiome Alteration in Type 2 Diabetes Mellitus Model of Zebrafish",
+  "passage": "Proteobacteria phylum dominated the zebrafish gut microbiome (Figs 1D and S5), consistent with a previous study. The second most dominant phylum was Bacteroidetes, which showed a tendency (p < 0.2) to reduce in abundance in T2DM zebrafish. Gaulke CA, et al. previously reported that the main phyla in adult zebrafish gut were Proteobacteria and Fusobacteria, and there were very few Bacteroidetes. Our result was slightly different from their result. This may be attributed to the difference in feeding, Gaulke CA, et al. fed their zebrafish with processed fish feed containing algae as an omnivorous diet, while we mainly fed our zebrafish Artemia and not algae-containing processed feed. As bacterial communities are known to be different in different fish facilities, we hypothesized that the difference in feed may have resulted in the difference in compositions of Bacteroidetes and Fusobacteria. In addition, Bacteroidetes are widely distributed in sea water, and our fish feed was made of krill and sea fish, which could be sources of Bacteroidetes in our zebrafish gut. Common zebrafish gut bacteria, Cetobacterium sp., was detected in our control group and its percentage of total reads (0.9%) is similar to the previous study. Interestingly, Cetobacterium disappeared from the T2DM group, probably due to the reduction of bacterial diversity (Fig. 1C)."
+ },
+ {
+  "topic": "hypertension",
+  "pmcid": "PMC7356296",
+  "title": "Children and Adolescents with Pulmonary Arterial Hypertension: Baseline and Follow-Up Data from the Polish Registry of Pulmonary Hypertension (BNP-PL)",
+  "passage": "PAH-specific treatments among IPAH and CHD-PAH patients at the time of enrolment are shown in Table 4. All patients received targeted PAH therapies, except 2 (2.5%) patients with reactive PAH who received only calcium channel blockers for their disease. A total of 36 (45%) patients were treated with monotherapy, 39 (48.8%) with double oral therapy, and 3 (3.8%) with a combination of oral drugs and prostacyclin analogues (triple combination therapy). One patient with the diagnosis of portopulmonary PAH was treated with sildenafil as monotherapy. Endothelin receptor antagonist (bosentan) was used by 61 (76.8%) patients. The group of phosphodiesterase-5 inhibitors was represented by sildenafil, which was used by 57 (71.3%) patients, and tadalafil was used by 1 (1.3%) patient. Prostacyclin analogues were represented only by subcutaneous treprostinil, which was used by three patients. One patient used riociguat, being a participant in the open label extension phase of a clinical trial at the time of enrolment."
+ },
+ {
+  "topic": "hypertension",
+  "pmcid": "PMC7654140",
+  "title": "A systematic review of the burden of hypertension, access to services and patient views of hypertension in humanitarian crisis settings",
+  "passage": "Six studies considered the barriers that patients face to manage their BP in crises, citing cost and availability of care, and severity of crisis in a given location as key reasons for disruptions in treatment and control. This group contains the only two qualitative studies included in the review. There were also only two studies measuring what the authors considered to be a proxy for patient understanding of hypertension, that is, whether or not patients took medications as prescribed. This ranged from 33.1% in China to 68.5% in Iraq."
+ },
+ {
+  "topic": "hypertension",
+  "pmcid": "PMC8149778",
+  "title": "A minimal clinically important difference measured by the Cambridge Pulmonary Hypertension Outcome Review for patients with idiopathic pulmonary arterial hypertension",
+  "passage": "Anchor-based MCIDs generated from the mean change in CAMPHOR score for those who reported feeling ‘moderately better’ post PAH treatment were: Symptoms, –5 points; Activity, –4 points and QoL, –4 points and from ROC thresholds: Symptoms, –6 points (Area Under Receiver Operating Cure (AUROC) 0.79; 95% Confidence Interval (CI): 0.70–0.88), Activity, –6 points (AUROC 0.73; 95% CI: 0.63–0.84) and QoL, –1 points (AUROC 0.80; 95% CI: 0.72–0.88)."
+ },
+ {
+  "topic": "heart_failure",
+  "pmcid": "PMC6233272",
+  "title": "Transcriptome analysis of human heart failure reveals dysregulated cell adhesion in dilated cardiomyopathy and activated immune pathways in ischemic heart failure",
+  "passage": "To test the strength of our disease classifications, we conducted a random sampling analysis. We show that our classifications achieve the highest number of DEGs of any random classifications and are highly significant within a 99.99% confidence interval. In DCM vs NF 96.4% of combinations had five or less DEGs, and the maximum combination had 1105 DEGs (compared to the observed 3649: M = 8.50, SD = 76.03, p < 2.2e− 16; Additional file 3: Figure S1a). In ICM vs NF, 98.1% of combinations had five or less DEGs, and the maximum combination had 1940 DEGs (compared to the observed 4150: M = 9.59, SD = 106.29, p < 2.2e− 16; Additional file 3: Figure S1b). In ICM vs DCM, 96.8% of combinations had five or less DEGs, with the maximum combination having 560 DEGs (compared to the observed 874: M = 5.51, SD = 42.63, p = 4e− 12; Additional file 3: Figure S1c). No combination produced as many DEGs as our NF and disease cohorts, suggesting our original clinical classifications were rigorous."
+ },
+ {
+  "topic": "heart_failure",
+  "pmcid": "PMC7655543",
+  "title": "qSOFA Score Is Useful to Assess Disease Severity in Patients With Heart Failure in the Setting of a Heart Failure Unit (HFU)",
+  "passage": "The comparison of selected parameters assessed during HFU stay and at follow-up shows that patients with at least one qSOFA criterion were sicker and had worse outcome parameters. These patients were more frequently affected by failure of heart, liver, and kidney at baseline (OR 1.84, p = 0.044) and 3–6 days after admission (OR 2.62, p = 0.005). They further needed more often inotropic or vasopressor support (OR 7.14, p < 0.001) and had an ejection fraction below 30% (OR 2.40, p = 0.003). In addition, a higher proportion of these patients were categorized other than NOHRIA A at arrival (OR 4.02, p < 0.001). At follow-up, patients with a positive qSOFA score described worsening of heart failure symptoms and especially dyspnea according to NYHA III and IV more often (OR 2.02, p = 0.055 and OR 2.43, p = 0.005, respectively; Table 2)."
+ },
+ {
+  "topic": "heart_failure",
+  "pmcid": "PMC9493032",
+  "title": "Triglyceride glucose index and its combination with the Get with the Guidelines-Heart Failure score in predicting the prognosis in patients with heart failure",
+  "passage": "Relevant clinical indicators for in-hospital mortality such as age (< 65 vs. ≥ 65 years), ejection fraction (< 50% vs. ≥ 50%), sex (men vs. women), CAD (yes vs. no), and T2DM (yes vs. no) were evaluated using post hoc subgroup analysis. In subgroup analysis, we observed that a higher TyG index was significantly associated with an increased risk of in-hospital mortality after stratification by age, sex, CAD, and T2DM. However, the TyG index was less effective for predicting the endpoint in patients with HFpEF (Figure 2)."
+ },
+ {
+  "topic": "atrial_fibrillation",
+  "pmcid": "PMC7272441",
+  "title": "Specific Electrogram Characteristics Identify the Extra-Pulmonary Vein Arrhythmogenic Sources of Persistent Atrial Fibrillation – Characterization of the Arrhythmogenic Electrogram Patterns During Atrial Fibrillation and Sinus Rhythm",
+  "passage": "The impact of heterogeneously distributed non-conducting elements as a correlate of the low-voltage areas observed in study patients was evaluated in a computer model. Atrial fibrillation was first induced in a model that contained a simulated fibrotic area of 10 mm × 10 mm × 2 mm (Fig. 6A,B). In this model, the wave front invaded the affected area and anchored to it, leading to development of a stable rotational source displaying rotational electrical activity around the fibrotic area (Fig. 6C–E). Simulated electrograms recorded from within this area showed low bipolar voltage (Fig. 6F) with prolonged duration that covered ≥70% of the simulated AF cycle length with spatio-temporal dispersion pattern on virtual electrodes E1-4 (Fig. 6G–I)."
+ },
+ {
+  "topic": "atrial_fibrillation",
+  "pmcid": "PMC8173399",
+  "title": "Performance of a Mobile Single-Lead Electrocardiogram Technology for Atrial Fibrillation Screening in a Semirural African Population: Insights From “The Heart of Ethiopia: Focus on Atrial Fibrillation” (TEFF-AF) Study",
+  "passage": "In total, 154 participants met criteria for a 12-lead ECG, but this was obtained in only 59.09% (91/154) due to participants not wanting to wait for the 12-lead ECG to be performed in the SCH emergency room. However, upon review of the single-lead ECGs meeting study criteria for a 12-lead ECG to be performed, the cardiologists adjudicated 89.61% (138/154) of these single lead ECGs to be of adequate quality for a rhythm decision. In total, diagnoses from the 12-lead ECGs were 89.01% (81/91) sinus rhythm, 1.10% (1/91) supraventricular tachycardia, and 9.89% (9/91) AF."
+ },
+ {
+  "topic": "atrial_fibrillation",
+  "pmcid": "PMC9598768",
+  "title": "Automated Atrial Fibrillation Detection with ECG",
+  "passage": "The precision and recall metrics over each learning epoch between the training and validation sets are shown in Figure 8. At the end of the training, the training set has a precision of 98.86%, a recall of 100.00%, and an MCC of 98.53%; the validation set has a precision of 83.17% a recall of 85.71%, and an MCC of 79.10%. From Figure 8, we observe that the transfer learning stage has a fairly high recall and a much lower precision, and the fine-tuning process is significantly improving the precision at a slight expense of recall for the validation set. The validation recall curve fluctuates little after epoch number 60 and is maintained above 80%. On the other hand, as the training precision curve approaches perfection, the validation precision curve maintains on the rise with its dips growing higher. Therefore, we experimented with a larger EfficientNet model, B1, but the performance metrics are inferior to those obtained from our B0 model. Table 3 also lists the model performance on the augmented dataset, and except for a slightly higher precision, AUC and AUC-PR, other metrics are inferior to those of the B0 model. Considering the extra computational time and resources on a dataset double the size for no significant improvement on model performance, we chose to only use the first set of spectrograms."
+ },
+ {
+  "topic": "stroke",
+  "pmcid": "PMC5550489",
+  "title": "Pre-stroke apathy symptoms are associated with an increased risk of delirium in stroke patients",
+  "passage": "Information about pre-stroke neuropsychiatric symptoms was available for 606 patients (80.8%) and we included them into further analyses. Median age in this group was 73 (interquartiles: 63–82) and median NIHSS score was 6 (interquartiles: 3–14). Fifty-three per cent of patients were women. Baseline characteristic (age, sex and NIHSS score on admission) of patients included into analyses did not differ from the total cohort of patients participated in PROPOLIS."
+ },
+ {
+  "topic": "stroke",
+  "pmcid": "PMC7696846",
+  "title": "MPG and NPRL3 Polymorphisms Are Associated with Ischemic Stroke Susceptibility and Post-Stroke Mortality",
+  "passage": "To determine if other factors contributed to the association of genotype and ischemic stroke, we stratified our genotype analyses by clinical variables (Tables S4 and S5). Moreover, we clarified the number of each subgroup in stratification analysis. These stratified analyses revealed many combined effects of genotype and ischemic stroke risk factors. Therefore, we next performed an analysis of interactions between the NPRL3 and MPG polymorphisms and environmental factors (Table 5, Table S6). Moreover, we clarified the number of each subgroup in interaction analysis. We found that the NPRL3 rs2541618 CT+TT genotype had synergistic effects with hypertension, diabetes mellitus, hyperlipidemia, and smoking (Table 5). Especially, NPRL3 rs2541618 CT+TT with hypertension (AOR, 3.120; 95% CI, 2.116–4.599) was shown to significantly increase ischemic stroke prevalence. In addition, NPRL3 rs2541618 CT+TT with diabetes mellitus (AOR, 2.904; 95% CI, 1.758–4.796) was shown to significantly increase ischemic stroke prevalence. Furthermore, NPRL3 rs2541618 CT+TT had a combinatorial effect with HDL-c<40(M)/50(F) (AOR, 6.364; 95% CI, 4.103–9.869) and NPRL3 rs2541618 CT+TT was shown to possess a combinatorial effect with folate ≤3.54 nmol/L (AOR, 4.866; 95% CI, 2.527–9.370 (Table S6). Similarly, we found synergistic effects between this polymorphism and several clinical factors (hyperlipidemia, smoking, high homocysteine levels, and low prothrombin time levels) (Table 5 and Table S6). Furthermore, we found that the NPRL3 rs75187722 GA+AA genotype had synergistic effects with low HDL-c levels and high platelet levels (Table S6). "
+ },
+ {
+  "topic": "stroke",
+  "pmcid": "PMC10100068",
+  "title": "Stressed systems: Stroke unit bed occupancy and impact on reperfusion therapy in acute ischemic stroke",
+  "passage": "A total of 15,025 admissions were included, 5,659 with AIS, 899 with intracerebral hemorrhage, and 2,025 with TIA. Non-stroke diagnoses accounted for 5,720 admissions. The remaining 722 admissions were other cerebrovascular diseases, where amaurosis fugax/central retinal artery occlusion accounted for 388. In patients with AIS, 41.4% were women, and the median (IQR) age was 73 (64, 81) years. There were no significant differences by the year of admission in age, sex, or comorbidities in the study period (see Table 1), and the number of AIS admissions was constant [AIS admissions per day (mean) was 4.1 in 2019, 4.3 to 4.4 in 2020, 4.4 in 2021, and 4.1 in 2022]. The distribution of all (stroke and non-stroke) daily stroke center admissions was also constant. These admissions are visualized in Supplementary Figure 1."
+ },
+ {
+  "topic": "asthma",
+  "pmcid": "PMC6157154",
+  "title": "Asthma",
+  "passage": "Peak expiratory flow (PEF) monitoring is an acceptable alternative when spirometry is not available, and can also be useful for diagnosing occupational asthma and/or monitoring response to asthma treatments. However, PEF is not recommended for diagnosing asthma in children. PEF is usually measured in the morning and in the evening. A diurnal variation in PEF of more than 20% or an improvement of at least 60 L/min or at least 20% after inhalation of a rapid-acting bronchodilator suggests asthma. Although simpler to perform than spirometry, PEF is more effort-dependent and much less reliable. Therefore, as mentioned earlier, spirometry is the preferred method of documenting variable expiratory airflow limitation and confirming the diagnosis of asthma."
+ },
+ {
+  "topic": "asthma",
+  "pmcid": "PMC6206739",
+  "title": "Childhood asthma is associated with COPD and known asthma variants in COPDGene: a genome-wide association study",
+  "passage": "Genotype data was assessed in 8031 subjects who met case/control criteria (Additional file 1: Figure S1). Among the 5364 NHWs, there were 385 (7%) childhood asthma cases and 4979 (93%) controls without childhood asthma. Among the 2667 AAs, there were 325 (12%) childhood asthma cases and 2342 (88%) controls. NHW and AA GWAS included all SNPs with minor allele frequency (MAF) ≥ 5%, Quantile-Quantile (QQ) and Manhattan plots including can be viewed in Additional file 1: Figure S2 and S3. Lambda values were 1.01 in both NHW and AA populations. Meta-analysis included all SNPs with MAF ≥ 1%, with a lower MAF cutoff used to account for the more modest correlation of variants between ancestries; QQ and Manhattan plots are in Additional file 1: Figure S4."
+ },
+ {
+  "topic": "asthma",
+  "pmcid": "PMC6917785",
+  "title": "Differential DAMP release was observed in the sputum of COPD, asthma and asthma-COPD overlap (ACO) patients",
+  "passage": "Dithiothreitol (DTT) is routinely selected to dissolve mucus proteins to obtain sputum supernatant. Although DTT has an effect on the analysis of some inflammatory markers in sputum supernatants such as IL-6, it had no effect on the assay standards for IL-1β or TNF-α. Two standard curves of each ELISA with normal reagent or 0.1% DTT were constructed to establish that DTT did not affect the estimations by ELISA in the present study (see Supplementary Table S1). Compared to NS and HS (1.62 ± 0.27 and 1.59 ± 0.27 ng/mL, respectively; Fig. 1a), the HMGB1 levels in the induced sputum were significantly higher in patients with asthma, COPD, and ACO (4.51 ± 0.39, 15.77 ± 1.32, and 13.59 ± 1.22 ng/mL, respectively). Compared to asthmatics, patients with COPD and ACO had a significantly higher level of HMGB1 (both P ≤ 0.001)."
+ },
+ {
+  "topic": "sepsis",
+  "pmcid": "PMC7896572",
+  "title": "Effectiveness of a sepsis programme in a resource-limited setting: a retrospective analysis of data of a prospective observational study (Ubon-sepsis)",
+  "passage": "Table 1 shows the characteristics of the study patients. Patients in the SFT group were older and more likely to have underlying diseases of diabetes mellitus, cerebrovascular diseases and dyslipidaemia. Patients included in the SFT group had higher severity of organ dysfunction determined by the modified SOFA Score compared with the non-exposed group (median 6 (IQR 4–9) vs 4 (IQR 3–6), p<0.001). A higher proportion of patients in the SFT group were admitted directly to the ICU compared with the non-exposed group (19% vs 5%, p<0.001)."
+ },
+ {
+  "topic": "sepsis",
+  "pmcid": "PMC8666620",
+  "title": "Effect of Anti-Inflammatory and Antimicrobial Cosupplementations on Sepsis Prevention in Critically Ill Trauma Patients at High Risk for Sepsis",
+  "passage": "Monitoring the improvement (decrease) or deterioration (increase) in clinical and laboratory items of APACHE II score on day 6 compared to those on day 0 within the same group, the HR-C group showed a significant deterioration in APACHE II score (p-value = 0.014). Noteworthily, the LR, HR-DP, and HR-CB groups showed a significant improvement in APACHE II score on day 6 compared to their initial score on day 0 (p-value = 0.003, 0.003 and <0.0001 for LR, HR-DP and HR-CB groups, respectively) and a significant improvement compared to the HR-C group on day 6 (Tables 6, 7, Supplementary Figure S1A)."
+ },
+ {
+  "topic": "sepsis",
+  "pmcid": "PMC10793138",
+  "title": "Prevalence and Outcome of Sepsis: Mortality and Prolonged Intensive Care Unit Stay among Sepsis Patients Admitted to a Tertiary Centre in Malaysia",
+  "passage": "Out of 214 sepsis patients who survived admission to ICU, the length of ICU stays ranged from 1 to 51 days, with a mean of 14.61 (SD = 10.53) days. Eighty patients (37.4%) had prolonged ICU stays (95% CI: 30.9, 44.2). A few variables were excluded from the logistic regression analysis due to a small number of cases in each group (chronic liver disease, peptic ulcer disease, HIV, immunosuppressive or haematological disorder and ICU status)."
+ },
+ {
+  "topic": "tuberculosis",
+  "pmcid": "PMC6102324",
+  "title": "Relapse Versus Reinfection of Recurrent Tuberculosis Patients in a National Tuberculosis Specialized Hospital in Beijing, China",
+  "passage": "We further compared characteristics between relapse cases and reinfection cases. Overall, there were significantly more reinfection cases among male versus female patients, indicating that male gender is a risk factor for TB reinfection (OR [95% CI]: 4.188[1.012–17.392], P = 0.049). In contrast, ages, drug resistant profiles, the presence of comorbidities and the timing of a recurrent episode had no influence on percentage of relapse cases (Table 1)."
+ },
+ {
+  "topic": "tuberculosis",
+  "pmcid": "PMC8938880",
+  "title": "Serial measurement of M. tuberculosis in blood from critically-ill patients with HIV-associated tuberculosis",
+  "passage": "Twenty-eight patients with high predicted probability of MTBBSI were recruited (Fig. E2, online supplement); 19 (68%) were female, median age was 35 years (IQR 30 to 40), median CD4+ cell count was 33 cells/mm3 (IQR 17 to 72), and 8 (29%) participants died by 12 weeks follow-up. Median time to death was 21 days (range 1–75 days). All participants started standard ATT (weight-based, 4‐drug fixed‐dose combination tablets containing rifampicin, isoniazid, ethambutol, pyrazinamide, as per national guidelines), except one patient treated with an isoniazid- and pyrazinamide-sparing regimen owing to abnormal liver biochemistry, and one patient treated without ethambutol owing to renal impairment. All participants had rifampicin drug-sensitive TB confirmed on direct sensitivity testing."
+ },
+ {
+  "topic": "tuberculosis",
+  "pmcid": "PMC9855139",
+  "title": "First and Second-Line Anti-Tuberculosis Drug-Resistance Patterns in Pulmonary Tuberculosis Patients in Zambia",
+  "passage": "Resistance to any second-line anti-TB drugs was identified in 35.5% (11/31, 95% CI: 19.2–54.6%) of the DR-TB patients. Resistance to both bedaquiline and clofazimine was observed in 12.9% (4/31, 95% CI: 3.6–29.8%) of the patients. Resistance to clofazimine only was also observed in 12.9% (4/31, 95% CI: 3.6–29.8%) of patients while resistance to bedaquiline, clofazimine, levofloxacin and moxifloxacin was observed in 6.5% (2/31, 95% CI: 0.8–21.4%) of the patients. Resistance to moxifloxacin only (1.0 µg/mL and 0.25 µg/mL) was observed in 3.2% (1/31, (95% CI: 0.08–16.7%) of the patients (Supplementary Materials Table S1). One (3.2%) pre-XDR-TB and two (6.5%) XDR-TB cases were identified among the DR-TB patients. Table 3 summarizes the drug-resistance patterns to second-line anti-TB drugs."
+ },
+ {
+  "topic": "depression",
+  "pmcid": "PMC6252326",
+  "title": "The Metabolic Factor Kynurenic Acid of Kynurenine Pathway Predicts Major Depressive Disorder",
+  "passage": "Given that the previous analyses demonstrate an association between metabolic factors of KP and MDD, ROC analysis was performed to establish a diagnostic value of these metabolic factors. Accuracy of KYNA, QUIN, KYNA/QUIN, KYNA/KYN was 82.5, 76.6, 70.6, 76.0%, respectively, among which KYNA was the highest with an optimal diagnostic value 15.45 ng/ml. Sensitivity and specificity were 90.9 and 69.6%, respectively (see Figure 4). Given that KYNA and QUIN have higher accuracy, combination analysis of KYNA and QUIN was performed and diagnostic accuracy reached 83.6%."
+ },
+ {
+  "topic": "depression",
+  "pmcid": "PMC6803763",
+  "title": "BDNF genetic variants and methylation: effects on cognition in major depressive disorder",
+  "passage": "All genotyped polymorphisms were in Hardy-Weinberg equilibrium and had call rates higher than 90%. After correction for multiple testing using a 10,000 permutation procedure, two SNPs showed an association with cognitive performance under a dominant model: rs908867-T (standardized β: 0.228; P value: 0.013) was associated with the BVMTR test outcome, and rs925946-T (standardized β: 0.165; P value: 0.008) was associated with the BACS-SC result. No other associations between individual SNPs and cognitive performance were detected. We also tested for possible interactions between significant SNPs with sex, CTQ and MDD diagnosis. One significant result was found between the interaction of rs925946-T and MDD diagnosis with the BACS-SC result (MDD diagnosis [β: −0.25; p value: 0.005], rs925946 [β: 0.081; p value: 0.226], interaction MDD x rs925946-T [β: 0.171; p value: 0.035]). We also performed post hoc analyses of the association between individual SNPs and treatment resistance in the MDD group but found no significant association."
+ },
+ {
+  "topic": "depression",
+  "pmcid": "PMC9309346",
+  "title": "Differential Gut Microbiota Compositions Related With the Severity of Major Depressive Disorder",
+  "passage": "The co-occurrence networks deduced from the relative abundance of moderately or severely related genera were generated using Spearman’s correlation coefficient, which was used to reflect microbial changes in HC and moderate and severe MDD patients. As shown in Figure 2, the majority of altered genera belonging to phylum Actinobacteriota (n = 6, 75%) were specific to moderate MDD patients. The co-occurrence network showed that in moderate MDD patients, six genera from phylum Actinobacteriota and seven genera from phylum Firmicutes significantly covaried with one another, which generated two characteristic covarying networks from phyla Actinobacteriota and Firmicutes. No such specific covarying network was found in severe MDD patients. Meanwhile, among the identified differential genera, 19 (nine belonging to phylum Firmicutes and five belonging to phylum Bacteroidota) were consistently changed in MDD patients compared with HC (Figure 2). The co-occurrence network showed that there were two characteristic covarying networks from phyla Bacteroidota and Firmicutes in MDD groups."
+ },
+ {
+  "topic": "osteoporosis",
+  "pmcid": "PMC8187414",
+  "title": "Analyses of the relationship between hyperuricemia and osteoporosis",
+  "passage": "The adjusted OR (aOR) of hyperuricemia for osteoporosis was 0.79 [95% confidence interval (CI) = 0.71–0.87, P < 0.001, Table 2]. In subgroup analyses, the finding was consistent only in older women. The aORs were 0.86 (95% CI = 0.41–1.82) in ≤ 50-year-old men, 1.18 (95% CI = 0.80–1.72) in ≤ 50-year-old women, 1.08 (95% CI = 0.68–1.71) in 51–60 years old men, 0.76 women (95% CI = 0.64–0.90, P = 0.002) in 51–60 years old, 0.60 (95% CI = 0.38–0.94, P = 0.026) in > 60-year-old men, and 0.79 (95% CI = 0.69–0.91, P = 0.001) in > 60-year-old women. Statistical significance was observed in men > 60 years old and in women > 50 years old."
+ },
+ {
+  "topic": "osteoporosis",
+  "pmcid": "PMC5976644",
+  "title": "Circulating microRNAs as potential diagnostic biomarkers for osteoporosis",
+  "passage": "Diagnostic values for miR-122 in clinical samples for osteoporosis patients were not found to be significant in this data (AUC = 0.666, P = 0.058) (Fig. 3a). There were acceptable diagnostic values for the levels of hsa-miR-4516 in clinical samples for osteoporosis patients (AUC = 0.727,P = 0.023) (Fig. 3b). The sensitivity and specificity for miR-4516 in clinical samples were 71% and 62%, respectively. However, when both microRNAs were combined together, there was a much stronger diagnostic value for osteoporosis (AUC = 0.75, P = 0.004) than either separately (Fig. 3c). The results suggest that both microRNAs, miR-122-5p and miR-4516 could be used together to increase diagnostic value for osteoporosis."
+ },
+ {
+  "topic": "osteoporosis",
+  "pmcid": "PMC9418184",
+  "title": "The association between dietary sodium intake and osteoporosis",
+  "passage": "We performed Cox proportional-hazard model, using age, sex, and smoking history as covariates, to find an independent predictor of incipient osteoporosis. We found that decreased dietary salt intake was significantly associated with the development of osteoporosis and this association was not attenuated by further adjustment for BMI, WC, hemoglobin, corrected calcium, eGFR, and TG (e24UNaETanaka, adjusted HR = 0.859, 95% CI = 0.751–0.982, Table 3). To evaluate the linearity between e24UNaETanaka and the risk of osteoporosis, we performed multiple adjusted RCS analyses and found that there was a negative sublinear relationship between them in entire participants (Fig. 2)."
+ }
+]

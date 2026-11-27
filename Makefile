@@ -1,7 +1,7 @@
 # Windows: install make with `choco install make`, or run from Git Bash.
 PYTHON ?= python
 
-.PHONY: install lint format test coverage test-integration run dev up up-all up-stack down logs ingest index-toy eval-baseline eval pubmedqa
+.PHONY: install lint format test coverage test-integration run dev up up-all up-stack down logs ingest index-toy eval-baseline eval eval-near-domain pubmedqa
 
 install:
 	$(PYTHON) -m pip install --upgrade pip
@@ -77,6 +77,10 @@ pubmedqa:
 
 index-toy:
 	$(PYTHON) -m healthcare_rag.evaluation index
+
+# 30 on-topic questions the corpus cannot answer (needs `make eval` first for the threshold)
+eval-near-domain:
+	$(PYTHON) scripts/eval_near_domain.py --hardware "$(HARDWARE)"
 
 eval-baseline: index-toy
 	$(PYTHON) -m healthcare_rag.evaluation run --markdown docs/baseline_results.md --hardware "$(HARDWARE)"
