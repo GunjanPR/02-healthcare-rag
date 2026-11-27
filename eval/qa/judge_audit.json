@@ -1,6 +1,6 @@
 {
- "description": "Manual check of the LLM faithfulness judge (llama3.2 3B) on 20 answers from the full system, run v1, test split: 10 sampled from judge=YES and 10 from judge=NO (random.Random(11)). manual = whether every claim in the answer is supported by the passages it cites, read by the reviewer (Claude).",
- "reviewer": "Claude (AI), not a clinician",
+ "description": "Manual check of the LLM faithfulness judge (llama3.2 3B) on 20 answers from the full system, run v1, test split: 10 sampled from judge=YES and 10 from judge=NO (random.Random(11)). manual = whether every claim in the answer is supported by the passages it cites, read by the reviewer (an LLM).",
+ "reviewer": "an LLM (AI), not a clinician",
  "items": [
   {"id": "q033", "judge": false, "manual": true, "note": "verbatim from cited passage"},
   {"id": "q068", "judge": true, "manual": true},

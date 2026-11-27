@@ -1,6 +1,6 @@
 {
  "description": "Hand labels for every answered test question of the full system in eval/results/answers.json (2026-10-03 run). faithful = every factual claim in the answer is stated in, or directly follows from, the passages shown to the model (citation numbers ignored; citation accuracy is measured separately). Labeled blind to every judge's verdicts, sentence by sentence against the passages.",
- "reviewer": "Claude (AI), not a clinician",
+ "reviewer": "an LLM (AI), not a clinician",
  "answers": "docs/benchmarks/2026-10-19-faithfulness/answers_llama32_2026-10-03.json",
  "system": "full",
  "split": "test",

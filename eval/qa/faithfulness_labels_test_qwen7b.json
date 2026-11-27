@@ -1,6 +1,6 @@
 {
  "description": "Hand labels for every answered test question of the full system with qwen2.5:7b-instruct as the generator (eval/results/experiments/qwen7b__pmc__all.json, 2026-10-19). Same rule as faithfulness_labels_test.json: every factual claim must be stated in, or directly follow from, the passages shown to the model; citation numbers ignored. Labeled blind to the judge's verdicts.",
- "reviewer": "Claude (AI), not a clinician",
+ "reviewer": "an LLM (AI), not a clinician",
  "answers": "docs/benchmarks/2026-10-19-generator/answers_qwen7b.json",
  "system": "full",
  "split": "test",

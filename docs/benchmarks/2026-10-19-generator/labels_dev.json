@@ -1,6 +1,6 @@
 {
  "description": "Hand labels for the full system's answered dev questions under the two generators compared on dev (2026-10-19), same rule as eval/qa/faithfulness_labels_test.json. Used to choose the generator; test was run once afterwards.",
- "reviewer": "Claude (AI), not a clinician",
+ "reviewer": "an LLM (AI), not a clinician",
  "llama3.2": {
   "answers": "dev_llama32.json",
   "n": 46,
