@@ -9,7 +9,7 @@ mid-run. Two jobs:
     python -m healthcare_rag.judge audit
     # faithfulness rate of answered rows with one scorer
     python -m healthcare_rag.judge faithfulness eval/results/answers.json --scorer claims
-    # a scorer's verdicts vs the 88 blind hand labels of the full system's test answers
+    # a scorer's verdicts vs the 88 blind reference labels of the full system's test answers
     python -m healthcare_rag.judge labels eval/results/answers__faithfulness_claims_test.json
 
 Keyword grading misses right answers phrased in other words; the correctness judge is a
@@ -335,7 +335,7 @@ def cmd_faithfulness(args: argparse.Namespace, settings: Settings) -> None:
 
 
 def cmd_labels(args: argparse.Namespace, settings: Settings) -> None:
-    """Agreement of a faithfulness run (`faithfulness --out ...` JSON) with the hand labels.
+    """Agreement of a faithfulness run (`faithfulness --out ...` JSON) with the reference labels.
 
     Only rows whose answer text is the one that was labeled are compared."""
     import hashlib
@@ -380,7 +380,7 @@ def main(argv: list[str] | None = None) -> None:
     parser.add_argument("--nli-threshold", type=float, default=0.5)
     parser.add_argument("--lexical-threshold", type=float, default=0.6)
     parser.add_argument("--out", default="")
-    parser.add_argument("--labels", default="", help=f"hand labels for `labels` (default {LABELS})")
+    parser.add_argument("--labels", default="", help=f"reference labels (default {LABELS})")
     args = parser.parse_args(argv)
     settings = get_settings()
     commands = {

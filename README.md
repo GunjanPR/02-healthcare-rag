@@ -16,13 +16,17 @@ The service never calls a model provider directly. All chat and embedding calls 
 the **LLM Gateway (project 01)** through its OpenAI-compatible API, so routing, caching,
 rate limits, and per-query cost and latency come from the gateway.
 
-**Result:** on 92 held-out questions over 500 PMC articles, the system **improved answer
-accuracy by 10.9 points (77.2% → 88.0%) and NDCG@10 by 24% (0.592 → 0.734) against the
-BM25-only baseline**, and declined all 14 out-of-scope test questions without an LLM call.
-**95.3% of its answers are faithful to the retrieved passages by blind hand labels** (81/85,
-up from 88.6% with the earlier 3B generator), with p95 latency 0.86 s on an RTX 5070 Ti
-desktop (8.5 s on a 20 W laptop GPU) at $0 per query. Hand labels also showed that the LLM judges overstated their own reliability
-(kappa 0.58, not 0.83) and that a same-family judge misses its generator's errors (0 of 4).
+**Result:** on 92 held-out questions over 500 PMC articles, hybrid retrieval with MedCPT
+reranking **raised NDCG@10 by 24% (0.592 → 0.734, paired 95% CI +0.08 to +0.21) against
+BM25**. Answer accuracy rose from **82.6% to 88.0% (+5.4 points)** against the fair control,
+BM25 top 5 through the same pipeline and prompt, and from 77.2% against the simpler M1
+baseline. With N = 92 the answer-level gain is not statistically significant (CI −3.3 to
++15.2 points), so the claim this project makes is the retrieval gain. **95.3% of answers were
+faithful to the retrieved passages** (81/85, CI 88.5-98.2) by reference labels that an LLM
+produced sentence by sentence, blind to every automatic judge. Those labels also showed that
+the one-word LLM judges overstated their own reliability (kappa 0.58, not 0.83) and that a
+same-family judge misses its generator's errors (0 of 4). p95 latency is 0.86 s on an RTX
+5070 Ti desktop (8.5 s on a 20 W laptop GPU) at $0 per query.
 Details, caveats and confidence intervals are in [Evaluation & Results](#evaluation--results).
 
 ## Tech Stack
@@ -244,11 +248,13 @@ make format   # auto-fix lint and formatting
 
 ## Evaluation & Results
 
-**Headline (test split; retrieval measured 2026-10-03, generator 2026-10-19):** Against the
-BM25-only baseline, the full system raised **NDCG@10 from 0.592 to 0.734 (+24%)** and
-**answer accuracy from 77.2% to 88.0% (+10.9 points)** on 92 held-out PubMed Central
-questions, with **95.3% of its answers faithful to the passages by blind hand labels**. Over
-the same test set it declined **14 of 14** out-of-scope questions. End-to-end p50 / p95 latency
+**Headline (test split; retrieval measured 2026-10-03, generator 2026-10-19):** Against
+BM25, the full system raised **NDCG@10 from 0.592 to 0.734 (+24%, CI +0.08 to +0.21)** on 92
+held-out PubMed Central questions. Answer accuracy was **88.0% vs 82.6%** for the same pipeline
+on BM25 alone (+5.4 points, not significant at N = 92) and 77.2% for the M1 baseline. **95.3% of
+answers were faithful to the passages** by LLM-produced reference labels (see below). It
+declined **14 of 14** out-of-scope questions, as did both baselines, so that set does not
+separate the systems. End-to-end p50 / p95 latency
 was 0.57 s / 0.86 s on an RTX 5070 Ti desktop (5.5 s / 8.5 s on a laptop GPU held to 20 W).
 
 ### Method
@@ -256,16 +262,24 @@ was 0.57 s / 0.86 s on an RTX 5070 Ti desktop (5.5 s / 8.5 s on a laptop GPU hel
 - **Questions:** 159 in [eval/qa/questions.json](eval/qa/questions.json).
   - 139 are answerable: one passage per article, sampled with a fixed seed from results,
     abstract, discussion and conclusion sections
-    ([scripts/sample_qa_passages.py](scripts/sample_qa_passages.py)). Claude wrote each
+    ([scripts/sample_qa_passages.py](scripts/sample_qa_passages.py)). An LLM wrote each
     question and its reference answer keywords from that passage, paraphrasing rather
     than copying wording. That source chunk is the relevant chunk.
   - 20 are out of scope: medical questions the corpus does not cover.
-  - The questions and labels were written by Claude (an AI), not by clinicians.
+  - The questions and labels are LLM-generated, not written by clinicians. Questions
+    generated from a passage are easier to retrieve than real user questions, so absolute
+    scores are optimistic; the comparisons between systems use the same questions.
 - **Split:** dev = every third question (53). Dev was used only to pick the abstention
   threshold and rerank depth, and to decide on citation repair. Test = 106 questions (92
   answerable, 14 out of scope); all numbers below are on test.
-- **Baseline:** the M1 control: BM25-only retrieval (OpenSearch), top 3 passages, one
-  gateway call, no reranking, no abstention logic.
+- **Baselines:** two controls, both BM25-only (OpenSearch).
+  - `bm25_rag`, **the fair control**: the same LangGraph pipeline, prompt, citation check and
+    repair turn as the full system, with BM25 top 5 and no reranker or dense retrieval. Only
+    retrieval differs, so this isolates what the project adds.
+  - `m1_baseline`, the first version built: top 3 passages, a simpler prompt, one gateway call,
+    no citation check or abstention logic. It differs from the full system in passages,
+    prompt and post-processing, so it is kept as "where the project started", not as the
+    headline comparison.
 - **Full system:**
   1. hybrid retrieval (BM25 + `nomic-embed-text` dense, RRF), top 20
   2. MedCPT cross-encoder rerank, keep top 5
@@ -297,8 +311,9 @@ Two generators, same retrieval, reranking, threshold and prompt. The `llama3.2` 
 | Metric | M1 baseline, llama3.2 | Full, llama3.2 | M1 baseline, qwen2.5:7b | **Full, qwen2.5:7b (default)** |
 |---|---|---|---|---|
 | Answer accuracy (keyword match; abstain counts as wrong) | 77.2% | 87.0% | 77.2% | **88.0%** |
-| Answer accuracy, hand-adjudicated | 75.0% | 82.6% | 77.2% | **84.8%** |
-| **Faithful to the passages, hand-labeled** | - | 88.6% (78/88) | - | **95.3% (81/85)** |
+| Answer accuracy, BM25 through the same pipeline (`bm25_rag`) | 80.4% | 87.0% | 82.6% | **88.0%** |
+| Answer accuracy, adjudicated | 75.0% | 82.6% | 77.2% | **84.8%** |
+| **Faithful to the passages, reference labels** | - | 88.6% (78/88) | - | **95.3% (81/85)** |
 | Answered rate, answerable | 85.9% | 95.7% | 89.1% | 92.4% |
 | Cites the source chunk (when answered) | 53.2% | 63.6% | 56.1% | 75.3% |
 | Cites the source article (when answered) | 96.2% | 98.9% | 100% | 100% |
@@ -309,17 +324,22 @@ Two generators, same retrieval, reranking, threshold and prompt. The `llama3.2` 
 | Mean prompt / completion tokens | 1,175 / 31 | 1,689 / 50 | 1,193 / 37 | 1,604 / 34 |
 | Cost per query (gateway-reported) | $0 | $0 | $0 | $0 |
 
-- **Statistical strength:** full vs M1 baseline, keyword accuracy +10.9 points with qwen
-  (paired bootstrap 95% CI +0.0 to +20.7) and +9.8 with llama (+0.0 to +19.6): real on this
-  set but at the edge of significance with N = 92.
+- **Statistical strength:** against the fair control (`bm25_rag`), keyword accuracy is +5.4
+  points with qwen (paired bootstrap 95% CI −3.3 to +15.2) and +6.5 with llama (−3.3 to
+  +17.4): **not significant at N = 92**. Against M1 it is +10.9 with qwen (+0.0 to +20.7) and
+  +9.8 with llama (+0.0 to +19.6). The retrieval gain is significant (NDCG@10 CI +0.08 to
+  +0.21); the answer-level gain needs a larger question set to confirm. The CIs come from
+  the committed per-question answers (`docs/benchmarks/2026-10-19-generator/answers_qwen7b.json`,
+  `docs/benchmarks/2026-10-19-faithfulness/answers_llama32_2026-10-03.json`).
 - **Faithfulness and the >90% target (2026-10-19):** every answered test question of the
-  full system was labeled by hand, blind to any judge (reviewer: Claude, not a clinician).
+  full system got a reference label: an LLM read each answer sentence against the passages,
+  blind to every judge's verdict. These are not clinician or human labels.
   With llama3.2, 78/88 = **88.6%** were faithful, short of the target. With qwen2.5:7b,
   81/85 = **95.3%** (95% CI 88.5-98.2): the target is met on the point estimate, but the
   interval still reaches below 90%, and on the 85 questions both answered the difference
   (77 vs 81) is not significant (McNemar p = 0.39). Two of llama's ten unfaithful answers
   became abstentions.
-- **LLM judges were checked against those labels, and none can replace them.** The one-word
+- **One-word LLM judges were checked against those reference labels, and none can replace them.** The one-word
   `qwen2.5:7b` judge agrees with the llama labels at kappa 0.58 (a 20-item audit had
   suggested 0.83). Asking it to list and quote claims first was worse (0.31), and gemma3:4b
   says YES to almost everything. Judging qwen's own answers, the qwen judge caught **0 of 4**
@@ -331,14 +351,15 @@ Two generators, same retrieval, reranking, threshold and prompt. The `llama3.2` 
   terse prompt (fragments like "82.9% [2]"), and `qwen2.5:3b` (declined 43% of answerable
   questions).
 - **Keyword grading, checked:** every answer where the keywords and an LLM correctness judge
-  disagree (27 with llama, 11 with qwen) was read by hand. Corrected accuracy is in the table;
+  disagree (27 with llama, 11 with qwen) was read and adjudicated one by one. Corrected accuracy is in the table;
   keywords overstate the full system by 3-4 points.
 - **Cost of the bigger generator:** about +1.5 s at p50 on this GPU, because 18% of the 7B
   model runs on the CPU next to the embedder and the reranker. `CHAT_MODEL=llama3.2` gives
   back the faster, less faithful configuration.
 - **How out-of-scope questions are declined:** the full system declines them **without
-  calling the LLM** (rerank score gate). The baseline needs a generation call to say it
-  doesn't know.
+  calling the LLM** (rerank score gate). The baselines need a generation call to say they
+  don't know. The 20 out-of-scope questions are off-topic for the corpus (for example mpox,
+  Gaucher disease), and the threshold was tuned on only 6 of them, so 14/14 is an easy test.
 - **Citation repair:** the first measured run (v1) discarded uncited answers, which gave
   81.5% accuracy for the llama full system. Dev showed that every discarded answer was
   otherwise correct, so v2 adds one follow-up turn asking for citations. Both runs are in
@@ -356,7 +377,7 @@ Two generators, same retrieval, reranking, threshold and prompt. The `llama3.2` 
   p95 **0.57 s / 0.86 s** (was 5.5 s / 8.5 s), M1 baseline 0.45 s / 0.67 s (was 4.1 s / 6.4 s),
   hybrid retrieval + rerank 84 / 90 ms (was 302 / 346 ms). BM25 retrieval alone was slower
   (48 vs 12 ms p50) on a freshly started OpenSearch container. Faithfulness (95.3%) comes from
-  hand labels of the laptop run's answers and was not re-labelled.
+  reference labels of the laptop run's answers and was not re-labelled.
 
 ### PubMedQA (external benchmark, measured 2026-10-03)
 
@@ -446,10 +467,10 @@ Milestones follow [SHARED_STANDARDS.md](../SHARED_STANDARDS.md). Each one has a 
 - [x] Hybrid retrieval (RRF) + metadata filters (section, topic, PMCID, year) + reranking (MedCPT cross-encoder)
 
 ### M4: Evaluation & testing
-- [x] QA set: 159 questions (139 answerable from sampled passages + 20 out of scope), dev/test split; written by Claude, not clinician-labeled
+- [x] QA set: 159 questions (139 answerable from sampled passages + 20 out of scope), dev/test split; LLM-generated, not clinician-labeled
 - [x] Retrieval eval: recall@k, NDCG@10, MRR vs the BM25-only baseline (`make eval`)
-- [x] Answer eval: accuracy, citation accuracy, abstention; faithfulness hand-labeled on every answered test question (blind), with LLM judges scored against those labels and every judge/keyword disagreement read by hand
-- [x] Faithfulness target (>90%): 95.3% hand-labeled with `qwen2.5:7b-instruct` (CI 88.5-98.2; was 88.6% with `llama3.2`)
+- [x] Answer eval: accuracy, citation accuracy, abstention; faithfulness reference-labeled on every answered test question (blind to the judges), with one-word LLM judges scored against those labels and every judge/keyword disagreement adjudicated
+- [x] Faithfulness target (>90%): 95.3% by reference labels with `qwen2.5:7b-instruct` (CI 88.5-98.2; was 88.6% with `llama3.2`)
 - [x] Unit + integration tests (metrics, graph, endpoints, failure paths; OpenSearch/Qdrant integration)
 
 ### M5: Observability / monitoring

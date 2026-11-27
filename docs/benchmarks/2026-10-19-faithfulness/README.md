@@ -17,7 +17,7 @@ python -m healthcare_rag.judge correctness eval/results/answers.json --split tes
 
 ## 1. Which faithfulness scorer can be trusted? (`faithfulness_audit.json`)
 
-Each scorer against the 20 hand labels in `eval/qa/judge_audit.json` (17 faithful, 3 not).
+Each scorer against the 20 reference labels in `eval/qa/judge_audit.json` (17 faithful, 3 not).
 
 | Scorer | Agreement | Cohen's kappa | Faithful matched | Unfaithful matched |
 |---|---|---|---|---|
@@ -26,7 +26,7 @@ Each scorer against the 20 hand labels in `eval/qa/judge_audit.json` (17 faithfu
 | NLI, nli-deberta-v3-base (entailment p >= 0.5) | 0.30 | 0.06 | 3/17 | 3/3 |
 | **qwen2.5:7b-instruct judge** | **0.95** | **0.83** | **16/17** | **3/3** |
 
-Only the qwen judge is close to the hand labels, so it is the only scorer whose rate is
+Only the qwen judge is close to the reference labels, so it is the only scorer whose rate is
 reported, and it is now the default `--scorer`. The NLI model rejects almost every claim
 (passages are long and claims are paraphrased), so its rates below are not meaningful.
 Caveat: the audit has only 3 unfaithful examples, so the judge's ability to catch an
@@ -58,7 +58,7 @@ the README; the judge is a second opinion.
 | BM25 RAG | 80.4% | 73.9% | 89.1% | 0.69 |
 | Full system | 87.0% | 77.2% | 90.2% | 0.67 |
 
-The two graders disagree on 27 of 276 answers. Claude (not a clinician) read every one
+The two graders disagree on 27 of 276 answers. Every one was adjudicated individually (by an LLM reviewer, not a clinician)
 against the question and answer; the verdicts are below.
 
 | Who was right | Count | Answers |
@@ -75,15 +75,15 @@ counted wrong): M1 baseline **75.0%** (69/92), BM25 RAG **80.4%** (74/92), full 
 is too strict to replace keyword grading: it was wrong in 17 of the 27 disagreements and
 right in 6.
 
-## 4. Every test answer labeled by hand (added later the same day)
+## 4. A reference label for every test answer (added later the same day)
 
 The 20-item audit above has only 3 unfaithful answers, so it says little about how well a
-judge catches them. All 88 answered test questions of the full system were then labeled by
-hand, blind to every judge's verdicts: each answer sentence was read against the passages
-shown to the model (`eval/qa/faithfulness_labels_test.json`, reviewer Claude, not a
+judge catches them. All 88 answered test questions of the full system were then given a
+reference label, blind to every judge's verdicts: each answer sentence was read against the passages
+shown to the model (`eval/qa/faithfulness_labels_test.json`, reviewer: an LLM, not a
 clinician; citation numbers ignored, since citation accuracy is measured separately).
 
-**Hand-labeled faithfulness of the full system: 78/88 = 88.6% (95% CI 80.3-93.7).** The ten
+**Reference-labeled faithfulness of the full system: 78/88 = 88.6% (95% CI 80.3-93.7).** The ten
 unfaithful answers: four attach a number to the wrong group or measure (q014, q044, q096,
 q123), four add claims the passages do not make (a study limitation, outside knowledge,
 a trend by age, unstated sources: q045, q098, q126, q072), one says the passages have no
@@ -108,8 +108,8 @@ raw runs in `labels_check_*.json`):
   still said YES to a reversed claim (q078).
 - gemma3:4b says YES to almost everything.
 
-So the faithfulness target is judged by the hand labels from here on, with the one-word
+So the faithfulness target is judged by the reference labels from here on, with the one-word
 judge as a cross-check.
 
-The generator change that followed (llama3.2 → qwen2.5:7b-instruct, 95.3% hand-labeled) is in
+The generator change that followed (llama3.2 → qwen2.5:7b-instruct, 95.3% reference-labeled) is in
 [../2026-10-19-generator](../2026-10-19-generator/README.md).

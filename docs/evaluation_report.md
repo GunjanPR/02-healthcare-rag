@@ -2,10 +2,10 @@
 
 > **Update 2026-10-19.** The default generator is now `qwen2.5:7b-instruct`, chosen on dev
 > and run on test once with all three systems. Full system on test: keyword accuracy 88.0%
-> (M1 baseline with the same generator 77.2%), hand-adjudicated 84.8%, **faithful by blind
-> hand labels 95.3% (81/85)** vs 88.6% (78/88) with `llama3.2`, source-chunk citation 75.3%,
+> (BM25 through the same pipeline 82.6%, M1 baseline 77.2%), adjudicated 84.8%, **faithful by blind
+> reference labels 95.3% (81/85)** vs 88.6% (78/88) with `llama3.2`, source-chunk citation 75.3%,
 > latency p50 5.5 s / p95 8.5 s. The tables below are the 2026-10-03 `llama3.2` run, kept
-> as generated. The new run, the hand labels and the judge checks are in
+> as generated. The new run, the reference labels and the judge checks are in
 > [benchmarks/2026-10-19-generator](benchmarks/2026-10-19-generator/README.md) and
 > [benchmarks/2026-10-19-faithfulness](benchmarks/2026-10-19-faithfulness/README.md).
 
@@ -59,7 +59,7 @@ The full system declines to answer when the best MedCPT score of the reranked pa
 | Citation accuracy: cites the source article | 96.2% | 98.8% | 98.9% |
 | Answers with at least one valid citation | 96.2% | 100.0% | 100.0% |
 | Faithful, llama3.2 self-judge (unreliable, superseded below) | 38.0% | 43.0% | 43.2% |
-| Faithful, qwen2.5:7b judge (2026-10-19; kappa 0.83 vs hand labels) | 81.0% | 90.7% | 86.4% |
+| Faithful, qwen2.5:7b judge (2026-10-19; kappa 0.83 vs reference labels) | 81.0% | 90.7% | 86.4% |
 | Out-of-scope questions declined | 100.0% | 100.0% | 100.0% |
 | Abstention precision (declines that were out of scope) | 51.9% | 70.0% | 77.8% |
 | End-to-end latency p50 | 2740 ms | 3688 ms | 4065 ms |
@@ -77,5 +77,5 @@ Dev split, for reference (the threshold was tuned here): m1_baseline accuracy 87
 ## How to read this
 
 - Keyword grading: an answer is correct when every keyword group of the reference appears as a whole term. It does not catch a right answer phrased with other words, and it gives no credit for a refusal on an answerable question.
-- Faithfulness: the original judge was the 3B model that writes the answers, and a manual check of 20 of its verdicts (`eval/qa/judge_audit.json`) found 7 of its 10 NO verdicts wrong. The qwen2.5:7b row comes from `python -m healthcare_rag.judge` (2026-10-19), a judge from another model family that agrees with those 20 labels 95% of the time (kappa 0.83). Audit, raw outputs and a hand check of every judge/keyword correctness disagreement: [benchmarks/2026-10-19-faithfulness](benchmarks/2026-10-19-faithfulness/README.md).
+- Faithfulness: the original judge was the 3B model that writes the answers, and a separate check of 20 of its verdicts (`eval/qa/judge_audit.json`) found 7 of its 10 NO verdicts wrong. The qwen2.5:7b row comes from `python -m healthcare_rag.judge` (2026-10-19), a judge from another model family that agrees with those 20 labels 95% of the time (kappa 0.83). Audit, raw outputs and a hand check of every judge/keyword correctness disagreement: [benchmarks/2026-10-19-faithfulness](benchmarks/2026-10-19-faithfulness/README.md).
 - Latency is client-side and sequential on one laptop GPU shared by generation, embeddings and the reranker. Cost is $0 because the gateway prices the local Ollama backend at zero; token counts are recorded to price other backends.

@@ -16,7 +16,7 @@ class Settings(BaseSettings):
     # LLM Gateway (01-llm-gateway): all chat and embedding calls go through it
     gateway_base_url: str = "http://127.0.0.1:8000/v1"
     gateway_api_key: str = ""
-    # qwen2.5:7b-instruct replaced llama3.2 (3B) on 2026-10-19: hand-labeled test faithfulness
+    # qwen2.5:7b-instruct replaced llama3.2 (3B) on 2026-10-19: reference-labeled test faithfulness
     # 88.6% -> 95.3%, ~1.5 s slower at p50 (docs/benchmarks/2026-10-19-generator)
     chat_model: str = "qwen2.5:7b-instruct"
     embedding_model: str = "nomic-embed-text"
