@@ -20,8 +20,8 @@ rate limits, and per-query cost and latency come from the gateway.
 accuracy by 10.9 points (77.2% → 88.0%) and NDCG@10 by 24% (0.592 → 0.734) against the
 BM25-only baseline**, and declined all 14 out-of-scope test questions without an LLM call.
 **95.3% of its answers are faithful to the retrieved passages by blind hand labels** (81/85,
-up from 88.6% with the earlier 3B generator), with p95 latency 8.5 s on a 20 W laptop GPU at
-$0 per query. Hand labels also showed that the LLM judges overstated their own reliability
+up from 88.6% with the earlier 3B generator), with p95 latency 0.86 s on an RTX 5070 Ti
+desktop (8.5 s on a 20 W laptop GPU) at $0 per query. Hand labels also showed that the LLM judges overstated their own reliability
 (kappa 0.58, not 0.83) and that a same-family judge misses its generator's errors (0 of 4).
 Details, caveats and confidence intervals are in [Evaluation & Results](#evaluation--results).
 
@@ -126,8 +126,9 @@ so the exact corpus can be rebuilt.
 
 **Current corpus (built 2026-10-03):** 500 articles (50 per topic), 8,369 chunks, and 3
 duplicate chunks dropped. Indexing measured on the laptop described below, on AC power:
-- BM25 upsert: 17 s.
-- Embedding: 163 s (51 chunks/s, 2.95 M tokens, $0 on the local backend).
+- BM25 upsert: 17 s (17 s on the RTX 5070 Ti desktop too).
+- Embedding: 163 s (51 chunks/s, 2.95 M tokens, $0 on the local backend); 58 s
+  (143 chunks/s) on the desktop, with the gateway rate limit off.
 - A second run embedded 0 chunks and left both counts unchanged. The counts also
   survived a container restart.
 
@@ -164,7 +165,7 @@ make eval HARDWARE="<machine, GPU, power state>"   # retrieval + tuning + answer
 python scripts/demo.py --markdown docs/demo.md     # scripted walkthrough of every endpoint
 ```
 Check that a laptop is on AC power before measuring. `make eval` took about 1 hour on the
-20 W laptop GPU.
+20 W laptop GPU and 8.4 minutes on an RTX 5070 Ti desktop.
 
 ### Run the M1 baseline
 ```bash
@@ -217,7 +218,7 @@ make index-toy && OPENSEARCH_INDEX=toy_chunks make dev
 
   | Alert | Fires when |
   |---|---|
-  | AskLatencyHigh | `/ask` p95 > 10 s for 5 min (measured test p95: 8.5 s with qwen2.5:7b, 7.6 s with llama3.2) |
+  | AskLatencyHigh | `/ask` p95 > 10 s for 5 min (measured test p95 on the 20 W laptop: 8.5 s with qwen2.5:7b, 7.6 s with llama3.2; 0.86 s with qwen2.5:7b on the RTX 5070 Ti desktop) |
   | AbstentionRateHigh | more than 50% of `/ask` requests abstain over 15 min |
   | UncitedAnswersHigh | more than 20% of answers are dropped for missing citations over 15 min |
   | BackendErrors | more than 5 gateway or search failures in 5 min |
@@ -247,8 +248,8 @@ make format   # auto-fix lint and formatting
 BM25-only baseline, the full system raised **NDCG@10 from 0.592 to 0.734 (+24%)** and
 **answer accuracy from 77.2% to 88.0% (+10.9 points)** on 92 held-out PubMed Central
 questions, with **95.3% of its answers faithful to the passages by blind hand labels**. Over
-the same test set it declined **14 of 14** out-of-scope questions. End-to-end p95 latency
-was 8.5 s on a laptop GPU held to 20 W.
+the same test set it declined **14 of 14** out-of-scope questions. End-to-end p50 / p95 latency
+was 0.57 s / 0.86 s on an RTX 5070 Ti desktop (5.5 s / 8.5 s on a laptop GPU held to 20 W).
 
 ### Method
 - **Corpus:** 500 CC BY/CC0 PMC OA articles, 8,369 chunks (see *Data* above).
@@ -347,6 +348,15 @@ Two generators, same retrieval, reranking, threshold and prompt. The `llama3.2` 
 - **Hardware:** Acer Nitro V 15 (i5-13420H, RTX 4050 Laptop 6 GB) on AC power over
   USB-C, with the GPU held to **20 W**. Ollama, the embedder and the reranker share that
   GPU, and requests run one at a time.
+- **Re-run on a desktop (2026-11-27):** AMD Ryzen 7 9800X3D, RTX 5070 Ti 16 GB at full power,
+  same code, corpus, questions and `make eval`
+  ([report](docs/benchmarks/2026-11-27-xtrrage/evaluation_report.md)). Quality held: accuracy
+  77.2% → 88.0% (identical), NDCG@10 0.595 → 0.732 (vs 0.592 → 0.734), 14/14 out-of-scope
+  declined, 75.6% of answers cite the source chunk. Latency fell about 10×: full system p50 /
+  p95 **0.57 s / 0.86 s** (was 5.5 s / 8.5 s), M1 baseline 0.45 s / 0.67 s (was 4.1 s / 6.4 s),
+  hybrid retrieval + rerank 84 / 90 ms (was 302 / 346 ms). BM25 retrieval alone was slower
+  (48 vs 12 ms p50) on a freshly started OpenSearch container. Faithfulness (95.3%) comes from
+  hand labels of the laptop run's answers and was not re-labelled.
 
 ### PubMedQA (external benchmark, measured 2026-10-03)
 

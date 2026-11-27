@@ -21,8 +21,9 @@ qualifiers if you shorten a bullet. Do not round the confidence-interval caveat 
   that lifted test accuracy from 81.5% to 87.0%.
 - Routed all inference through a self-built LLM gateway and instrumented the service with
   Prometheus/Grafana and OpenTelemetry. A single Jaeger trace spans the RAG API and the
-  gateway, and alerts cover latency, abstention and citation failures. p95 latency is
-  8.5 s on a 20 W laptop GPU at $0 per query (7B generator).
+  gateway, and alerts cover latency, abstention and citation failures. End-to-end p50 / p95
+  latency is 0.57 s / 0.86 s on an RTX 5070 Ti desktop at $0 per query (7B generator;
+  5.5 s / 8.5 s on a 20 W laptop GPU).
 - Raised answer faithfulness from 88.6% to 95.3% (blind hand labels on every answered test
   question, n = 85-88), past the project's 90% target, by choosing a 7B generator on the dev
   split after prompt, citation-relabeling and 3B-model variants failed there; cost was +1.5 s
@@ -56,8 +57,10 @@ qualifiers if you shorten a bullet. Do not round the confidence-interval caveat 
   model's unfaithful answers became abstentions with the 7B model.
 - Hand-corrected accuracy is 84.8% (full) vs 77.2% (baseline). The 88.0% headline is
   keyword-graded; quote the corrected figure if pressed.
-- p95 latency is 8.5 s with the 7B generator (7.6 s with the 3B one).
+- p95 latency is 0.86 s with the 7B generator on the RTX 5070 Ti desktop (2026-11-27). On the
+  20 W laptop it was 8.5 s with the 7B generator and 7.6 s with the 3B one.
 - PubMedQA: 61.8% for both the full system and the baseline (no gain; retrieval was not the
   bottleneck there). Don't cite it as an improvement.
-- Latency was measured on one consumer laptop GPU at a 20 W cap with requests run one at
-  a time. It is not a throughput benchmark.
+- Latency was measured on one consumer GPU with requests run one at a time (a 20 W laptop
+  GPU, then an RTX 5070 Ti desktop). It is not a throughput benchmark. The desktop re-run
+  reproduced the quality numbers (88.0% accuracy, NDCG@10 0.732) and cut latency about 10×.
