@@ -51,6 +51,9 @@ RTX 5070 Ti desktop on 2026-11-27). Keep the qualifiers if you shorten a bullet.
   overstate the full system by 3-4 points.
 - Out-of-scope: 14/14 declined, but both baselines also declined 14/14, so this set does not
   separate the systems. The threshold was tuned on 6 dev questions.
+- Near-domain unanswerable set (30 LLM-written questions from PMC articles outside the corpus):
+  full 29/30 declined, `bm25_rag` 30/30, M1 28/30. Same conclusion; the gate's benefit is that
+  22/30 were declined without an LLM call.
 - PubMedQA: 61.8% for both the full system and the baseline (no gain; retrieval was not the
   bottleneck there, the oracle scores 61.4%). Don't cite it as an improvement.
 - Latency was measured on one consumer GPU with requests run one at a time. It is not a

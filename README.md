@@ -253,8 +253,8 @@ BM25, the full system raised **NDCG@10 from 0.592 to 0.734 (+24%, CI +0.08 to +0
 held-out PubMed Central questions. Answer accuracy was **88.0% vs 82.6%** for the same pipeline
 on BM25 alone (+5.4 points, not significant at N = 92) and 77.2% for the M1 baseline. **95.3% of
 answers were faithful to the passages** by LLM-produced reference labels (see below). It
-declined **14 of 14** out-of-scope questions, as did both baselines, so that set does not
-separate the systems. End-to-end p50 / p95 latency
+declined **14 of 14** out-of-scope questions and 29 of 30 harder near-domain ones; the baselines
+did about as well (14/14 and 30/30 or 28/30), so abstention does not separate the systems. End-to-end p50 / p95 latency
 was 0.57 s / 0.86 s on an RTX 5070 Ti desktop (5.5 s / 8.5 s on a laptop GPU held to 20 W).
 
 ### Method
@@ -360,6 +360,12 @@ Two generators, same retrieval, reranking, threshold and prompt. The `llama3.2` 
   calling the LLM** (rerank score gate). The baselines need a generation call to say they
   don't know. The 20 out-of-scope questions are off-topic for the corpus (for example mpox,
   Gaucher disease), and the threshold was tuned on only 6 of them, so 14/14 is an easy test.
+- **Harder unanswerable questions** ([near-domain benchmark](docs/benchmarks/2026-11-27-near-domain/summary.md)):
+  30 article-specific biomedical questions written by an LLM from PMC articles outside the
+  corpus, so the corpus holds related text but not the answer. Declined: full system 29/30
+  (CI 83-99%), `bm25_rag` 30/30, M1 28/30. Abstention still does not separate the systems:
+  with a strict prompt, a 7B model declines well on its own. What the score gate adds is
+  cost: it declined 22 of the 30 without an LLM call.
 - **Citation repair:** the first measured run (v1) discarded uncited answers, which gave
   81.5% accuracy for the llama full system. Dev showed that every discarded answer was
   otherwise correct, so v2 adds one follow-up turn asking for citations. Both runs are in
