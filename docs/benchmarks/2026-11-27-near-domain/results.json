@@ -1,0 +1,2291 @@
+{
+ "threshold": 6.43359375,
+ "hardware": "RTX 5070 Ti desktop",
+ "summary": {
+  "m1_baseline": {
+   "declined": 28,
+   "n": 30,
+   "rate": 0.9333333333333333,
+   "ci95": [
+    0.7867618227892791,
+    0.9815233646723066
+   ],
+   "reasons": {
+    "refusal_text": 28,
+    "answered": 2
+   }
+  },
+  "bm25_rag": {
+   "declined": 30,
+   "n": 30,
+   "rate": 1.0,
+   "ci95": [
+    0.8864829086095221,
+    1.0
+   ],
+   "reasons": {
+    "model_insufficient": 30
+   }
+  },
+  "full": {
+   "declined": 29,
+   "n": 30,
+   "rate": 0.9666666666666667,
+   "ci95": [
+    0.8332924860304112,
+    0.9940915620051425
+   ],
+   "reasons": {
+    "low_score": 22,
+    "model_insufficient": 7,
+    "answered": 1
+   }
+  }
+ },
+ "rows": [
+  {
+   "id": "nd01",
+   "system": "m1_baseline",
+   "answer": "I don't know. [1] discusses the association between CKD measures (albuminuria and eGFR) and PAD in type 2 diabetes but does not provide information on the frequency of coronary heart disease in specific albuminuria and eGFR category groups for elderly patients.",
+   "abstained": true,
+   "reason": "refusal_text",
+   "passages": [
+    "PMC7912919:13",
+    "PMC8636991:6",
+    "PMC8261940:4"
+   ],
+   "cited": [
+    "PMC7912919:13"
+   ],
+   "top_score": null,
+   "latency_s": 4.363365400000475,
+   "generate_s": 4.276966299999913,
+   "timings": {},
+   "prompt_tokens": 1429,
+   "completion_tokens": 59,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd02",
+   "system": "m1_baseline",
+   "answer": "I don't know. The provided contexts do not contain information about odds ratios for type 2 diabetes per 1-unit higher genetically predicted cardiorespiratory fitness.",
+   "abstained": true,
+   "reason": "refusal_text",
+   "passages": [
+    "PMC7884814:6",
+    "PMC5409715:0",
+    "PMC4789194:0"
+   ],
+   "cited": [],
+   "top_score": null,
+   "latency_s": 0.41147780000028433,
+   "generate_s": 0.39250129999709316,
+   "timings": {},
+   "prompt_tokens": 1156,
+   "completion_tokens": 34,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd03",
+   "system": "m1_baseline",
+   "answer": "I don't know. The provided context does not contain information about zebrafish or type 2 diabetes models.",
+   "abstained": true,
+   "reason": "refusal_text",
+   "passages": [
+    "PMC9921812:3",
+    "PMC9921812:7",
+    "PMC9921812:0"
+   ],
+   "cited": [],
+   "top_score": null,
+   "latency_s": 0.39883060000283876,
+   "generate_s": 0.3438456999974733,
+   "timings": {},
+   "prompt_tokens": 1268,
+   "completion_tokens": 25,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd04",
+   "system": "m1_baseline",
+   "answer": "I don't know. [2] discusses pulmonary arterial hypertension associated with schistosomiasis and portal hypertension but does not provide information about the Polish pediatric pulmonary arterial hypertension registry or bosentan usage.",
+   "abstained": true,
+   "reason": "refusal_text",
+   "passages": [
+    "PMC9717483:9",
+    "PMC10695267:0",
+    "PMC10232855:5"
+   ],
+   "cited": [
+    "PMC10695267:0"
+   ],
+   "top_score": null,
+   "latency_s": 0.4858636999997543,
+   "generate_s": 0.4305631999995967,
+   "timings": {},
+   "prompt_tokens": 1083,
+   "completion_tokens": 43,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd05",
+   "system": "m1_baseline",
+   "answer": "I don't know. [2] discusses variations in the prescription rates and dosages of heart failure medication between Dutch heart failure clinics but does not provide information on hypertension medication adherence or variations between countries in humanitarian crisis settings.",
+   "abstained": true,
+   "reason": "refusal_text",
+   "passages": [
+    "PMC8615134:1",
+    "PMC7270463:10",
+    "PMC10699677:8"
+   ],
+   "cited": [
+    "PMC7270463:10"
+   ],
+   "top_score": null,
+   "latency_s": 0.5111245999978564,
+   "generate_s": 0.45839789999809,
+   "timings": {},
+   "prompt_tokens": 1144,
+   "completion_tokens": 45,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd06",
+   "system": "m1_baseline",
+   "answer": "I don't know. [1], [2] do not contain information about pulmonary hypertension or CAMPHOR symptoms score.",
+   "abstained": true,
+   "reason": "refusal_text",
+   "passages": [
+    "PMC10642815:16",
+    "PMC7575834:9",
+    "PMC10531022:18"
+   ],
+   "cited": [
+    "PMC10642815:16",
+    "PMC7575834:9"
+   ],
+   "top_score": null,
+   "latency_s": 0.37155889999849023,
+   "generate_s": 0.3183199000013701,
+   "timings": {},
+   "prompt_tokens": 1062,
+   "completion_tokens": 26,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd07",
+   "system": "m1_baseline",
+   "answer": "I don't know. The provided contexts do not contain specific information about the number of differentially expressed genes found between dilated cardiomyopathy and non-failing hearts.",
+   "abstained": true,
+   "reason": "refusal_text",
+   "passages": [
+    "PMC10604152:4",
+    "PMC8776114:6",
+    "PMC10253396:8"
+   ],
+   "cited": [],
+   "top_score": null,
+   "latency_s": 0.48158650000186753,
+   "generate_s": 0.4274638999995659,
+   "timings": {},
+   "prompt_tokens": 1445,
+   "completion_tokens": 35,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd08",
+   "system": "m1_baseline",
+   "answer": "I don't know. [2] discusses sepsis in burn patients and does not provide information about the use of inotropes or vasopressors in heart failure patients based on qSOFA criteria.",
+   "abstained": true,
+   "reason": "refusal_text",
+   "passages": [
+    "PMC6755852:15",
+    "PMC5547526:14",
+    "PMC6805810:2"
+   ],
+   "cited": [
+    "PMC5547526:14"
+   ],
+   "top_score": null,
+   "latency_s": 0.5392036000012013,
+   "generate_s": 0.4872983999994176,
+   "timings": {},
+   "prompt_tokens": 1353,
+   "completion_tokens": 45,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd09",
+   "system": "m1_baseline",
+   "answer": "I don't know.",
+   "abstained": true,
+   "reason": "refusal_text",
+   "passages": [
+    "PMC8257984:2",
+    "PMC6805810:2",
+    "PMC9457103:1"
+   ],
+   "cited": [],
+   "top_score": null,
+   "latency_s": 0.27606489999743644,
+   "generate_s": 0.2260067999995954,
+   "timings": {},
+   "prompt_tokens": 1335,
+   "completion_tokens": 6,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd10",
+   "system": "m1_baseline",
+   "answer": "I don't know. The provided contexts do not mention any simulations involving fibrotic areas in persistent atrial fibrillation.",
+   "abstained": true,
+   "reason": "refusal_text",
+   "passages": [
+    "PMC6746623:6",
+    "PMC6746623:13",
+    "PMC6746623:0"
+   ],
+   "cited": [],
+   "top_score": null,
+   "latency_s": 0.41463089999888325,
+   "generate_s": 0.3656881000024441,
+   "timings": {},
+   "prompt_tokens": 1412,
+   "completion_tokens": 26,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd11",
+   "system": "m1_baseline",
+   "answer": "I don't know. The provided contexts do not contain information about a semirural African atrial fibrillation screening study using a single-lead mobile ECG.",
+   "abstained": true,
+   "reason": "refusal_text",
+   "passages": [
+    "PMC6681215:3",
+    "PMC9274122:4",
+    "PMC5529968:0"
+   ],
+   "cited": [],
+   "top_score": null,
+   "latency_s": 0.5613677000001189,
+   "generate_s": 0.38949330000104965,
+   "timings": {},
+   "prompt_tokens": 1181,
+   "completion_tokens": 34,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd12",
+   "system": "m1_baseline",
+   "answer": "I don't know. The provided contexts do not contain information about a transfer-learning model for automated atrial fibrillation detection from ECG or its validation precision and recall.",
+   "abstained": true,
+   "reason": "refusal_text",
+   "passages": [
+    "PMC10073733:3",
+    "PMC10245321:17",
+    "PMC9274122:4"
+   ],
+   "cited": [],
+   "top_score": null,
+   "latency_s": 0.4268104000002495,
+   "generate_s": 0.41514420000021346,
+   "timings": {},
+   "prompt_tokens": 1315,
+   "completion_tokens": 35,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd13",
+   "system": "m1_baseline",
+   "answer": "The context provided does not contain information about pre-stroke apathy symptoms or their association with delirium after stroke. Therefore, I don't know.",
+   "abstained": true,
+   "reason": "refusal_text",
+   "passages": [
+    "PMC10858086:11",
+    "PMC10858086:1",
+    "PMC10858086:10"
+   ],
+   "cited": [],
+   "top_score": null,
+   "latency_s": 0.42828630000076373,
+   "generate_s": 0.37507730000288575,
+   "timings": {},
+   "prompt_tokens": 1142,
+   "completion_tokens": 32,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd14",
+   "system": "m1_baseline",
+   "answer": "I don't know. [1], [2], and [3] do not provide information about the NPRL3 genotype or its interaction with hypertension and diabetes regarding ischemic stroke risk.",
+   "abstained": true,
+   "reason": "refusal_text",
+   "passages": [
+    "PMC9582250:13",
+    "PMC10456278:9",
+    "PMC10163139:13"
+   ],
+   "cited": [
+    "PMC9582250:13",
+    "PMC10456278:9",
+    "PMC10163139:13"
+   ],
+   "top_score": null,
+   "latency_s": 0.46530219999840483,
+   "generate_s": 0.4070845999995072,
+   "timings": {},
+   "prompt_tokens": 1057,
+   "completion_tokens": 39,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd15",
+   "system": "m1_baseline",
+   "answer": "I don't know. The provided contexts do not contain information about the number of acute ischemic stroke admissions per day in a stroke unit from 2019 to 2022.",
+   "abstained": true,
+   "reason": "refusal_text",
+   "passages": [
+    "PMC10232855:9",
+    "PMC10232855:5",
+    "PMC10391888:4"
+   ],
+   "cited": [],
+   "top_score": null,
+   "latency_s": 0.504984000002878,
+   "generate_s": 0.4538619999984803,
+   "timings": {},
+   "prompt_tokens": 1333,
+   "completion_tokens": 41,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd16",
+   "system": "m1_baseline",
+   "answer": "An exaggerated variability in PEF (morning-to-evening more than 20%) can confirm the diagnosis of asthma. [1]",
+   "abstained": false,
+   "reason": "answered",
+   "passages": [
+    "PMC6018103:12",
+    "PMC10589163:3",
+    "PMC6469868:0"
+   ],
+   "cited": [
+    "PMC6018103:12"
+   ],
+   "top_score": null,
+   "latency_s": 0.4189065999999002,
+   "generate_s": 0.3606937000004109,
+   "timings": {},
+   "prompt_tokens": 1151,
+   "completion_tokens": 29,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd17",
+   "system": "m1_baseline",
+   "answer": "I don't know. [2] discusses asthma in treated US patients and does not provide information about COPDGene or the proportion of non-Hispanic white participants with childhood asthma.",
+   "abstained": true,
+   "reason": "refusal_text",
+   "passages": [
+    "PMC10457723:10",
+    "PMC10140050:11",
+    "PMC9030787:0"
+   ],
+   "cited": [
+    "PMC10140050:11"
+   ],
+   "top_score": null,
+   "latency_s": 0.545618200001627,
+   "generate_s": 0.4936020000022836,
+   "timings": {},
+   "prompt_tokens": 1753,
+   "completion_tokens": 38,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd18",
+   "system": "m1_baseline",
+   "answer": "I don't know. [1] [2] [3] do not contain information about HMGB1 levels in induced sputum of asthma patients compared with healthy non-smokers.",
+   "abstained": true,
+   "reason": "refusal_text",
+   "passages": [
+    "PMC9921812:28",
+    "PMC10381894:19",
+    "PMC5622943:4"
+   ],
+   "cited": [
+    "PMC9921812:28",
+    "PMC10381894:19",
+    "PMC5622943:4"
+   ],
+   "top_score": null,
+   "latency_s": 0.5017899999984365,
+   "generate_s": 0.44994949999818346,
+   "timings": {},
+   "prompt_tokens": 1328,
+   "completion_tokens": 39,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd19",
+   "system": "m1_baseline",
+   "answer": "I don't know. The provided contexts do not contain information about a comparison of median modified SOFA scores between a sepsis fast-track group and non-exposed patients in a resource-limited setting.",
+   "abstained": true,
+   "reason": "refusal_text",
+   "passages": [
+    "PMC8249046:19",
+    "PMC8249046:17",
+    "PMC10452812:0"
+   ],
+   "cited": [],
+   "top_score": null,
+   "latency_s": 0.5263471999969624,
+   "generate_s": 0.4717573000016273,
+   "timings": {},
+   "prompt_tokens": 1350,
+   "completion_tokens": 42,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd20",
+   "system": "m1_baseline",
+   "answer": "I don't know. [1], [2], and [3] do not provide information about supplementation groups or a sepsis prevention trial in critically ill trauma patients.",
+   "abstained": true,
+   "reason": "refusal_text",
+   "passages": [
+    "PMC10377223:7",
+    "PMC7324770:4",
+    "PMC9189265:15"
+   ],
+   "cited": [
+    "PMC10377223:7",
+    "PMC7324770:4",
+    "PMC9189265:15"
+   ],
+   "top_score": null,
+   "latency_s": 0.47849390000192216,
+   "generate_s": 0.42153830000097514,
+   "timings": {},
+   "prompt_tokens": 1284,
+   "completion_tokens": 36,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd21",
+   "system": "m1_baseline",
+   "answer": "I don't know. The provided contexts do not specify the proportion of sepsis patients who survived ICU admission and had a prolonged ICU stay.",
+   "abstained": true,
+   "reason": "refusal_text",
+   "passages": [
+    "PMC9189265:9",
+    "PMC8885730:4",
+    "PMC9189265:4"
+   ],
+   "cited": [],
+   "top_score": null,
+   "latency_s": 0.4506325000002107,
+   "generate_s": 0.39922909999950207,
+   "timings": {},
+   "prompt_tokens": 1379,
+   "completion_tokens": 30,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd22",
+   "system": "m1_baseline",
+   "answer": "Based on the provided contexts, the patient characteristic that was a risk factor for tuberculosis reinfection rather than relapse was a recent history of TB in the family, as implied by the presence of viable Mycobacterium tuberculosis in sputum after a cure, suggesting the possibility of reinfection from the home environment rather than treatment failure [1].",
+   "abstained": false,
+   "reason": "answered",
+   "passages": [
+    "PMC6822412:12",
+    "PMC8493041:0",
+    "PMC8493041:1"
+   ],
+   "cited": [
+    "PMC6822412:12"
+   ],
+   "top_score": null,
+   "latency_s": 0.6807800999995379,
+   "generate_s": 0.6313568000005034,
+   "timings": {},
+   "prompt_tokens": 1187,
+   "completion_tokens": 70,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd23",
+   "system": "m1_baseline",
+   "answer": "I don't know. [1], [2], and [3] do not provide information about critically ill patients with HIV-associated tuberculosis studied for M. tuberculosis bloodstream infection or their median CD4 count.",
+   "abstained": true,
+   "reason": "refusal_text",
+   "passages": [
+    "PMC8570039:30",
+    "PMC8493041:1",
+    "PMC10219491:11"
+   ],
+   "cited": [
+    "PMC8570039:30",
+    "PMC8493041:1",
+    "PMC10219491:11"
+   ],
+   "top_score": null,
+   "latency_s": 0.5187116999986756,
+   "generate_s": 0.4678483999996388,
+   "timings": {},
+   "prompt_tokens": 1337,
+   "completion_tokens": 42,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd24",
+   "system": "m1_baseline",
+   "answer": "I don't know. [1], [2], and [3] do not provide information specific to drug-resistant tuberculosis patients in Zambia or their proportion of resistance to any second-line drug.",
+   "abstained": true,
+   "reason": "refusal_text",
+   "passages": [
+    "PMC5830342:0",
+    "PMC10537529:19",
+    "PMC5964880:13"
+   ],
+   "cited": [
+    "PMC5830342:0",
+    "PMC10537529:19",
+    "PMC5964880:13"
+   ],
+   "top_score": null,
+   "latency_s": 1.1057185000026948,
+   "generate_s": 0.4105755999989924,
+   "timings": {},
+   "prompt_tokens": 1079,
+   "completion_tokens": 39,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd25",
+   "system": "m1_baseline",
+   "answer": "I don't know. [1], [2], and [3] do not mention kynurenic acid or its diagnostic accuracy for major depressive disorder.",
+   "abstained": true,
+   "reason": "refusal_text",
+   "passages": [
+    "PMC6925875:4",
+    "PMC6242826:1",
+    "PMC10033661:1"
+   ],
+   "cited": [
+    "PMC6925875:4",
+    "PMC6242826:1",
+    "PMC10033661:1"
+   ],
+   "top_score": null,
+   "latency_s": 0.9793743000009272,
+   "generate_s": 0.3513843000000634,
+   "timings": {},
+   "prompt_tokens": 928,
+   "completion_tokens": 33,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd26",
+   "system": "m1_baseline",
+   "answer": "I don't know. The provided contexts do not mention any association between a BDNF SNP and BVMT-R performance in major depressive disorder.",
+   "abstained": true,
+   "reason": "refusal_text",
+   "passages": [
+    "PMC10452342:8",
+    "PMC10452342:4",
+    "PMC10452342:3"
+   ],
+   "cited": [],
+   "top_score": null,
+   "latency_s": 0.5938913000027242,
+   "generate_s": 0.42566230000011274,
+   "timings": {},
+   "prompt_tokens": 1307,
+   "completion_tokens": 30,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd27",
+   "system": "m1_baseline",
+   "answer": "I don't know. The specific phylum's genera altered in moderate, but not severe, major depressive disorder were not mentioned in the provided contexts.",
+   "abstained": true,
+   "reason": "refusal_text",
+   "passages": [
+    "PMC10706777:0",
+    "PMC10706777:26",
+    "PMC10706777:4"
+   ],
+   "cited": [],
+   "top_score": null,
+   "latency_s": 0.6892374000017298,
+   "generate_s": 0.3712894000018423,
+   "timings": {},
+   "prompt_tokens": 1122,
+   "completion_tokens": 31,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd28",
+   "system": "m1_baseline",
+   "answer": "Don't know. [2] discusses the association between sleep patterns and osteoporosis, but does not provide information on the association between hyperuricemia and osteoporosis.",
+   "abstained": true,
+   "reason": "refusal_text",
+   "passages": [
+    "PMC6928928:27",
+    "PMC7568695:13",
+    "PMC8296897:10"
+   ],
+   "cited": [
+    "PMC7568695:13"
+   ],
+   "top_score": null,
+   "latency_s": 0.8617543000000296,
+   "generate_s": 0.3935635000016191,
+   "timings": {},
+   "prompt_tokens": 1078,
+   "completion_tokens": 37,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd29",
+   "system": "m1_baseline",
+   "answer": "I don't know. The context provided does not contain any information about miR-4516 or diagnosing osteoporosis.",
+   "abstained": true,
+   "reason": "refusal_text",
+   "passages": [
+    "PMC6518454:9",
+    "PMC6518454:8",
+    "PMC6518454:11"
+   ],
+   "cited": [],
+   "top_score": null,
+   "latency_s": 0.47233609999966575,
+   "generate_s": 0.4456141000009666,
+   "timings": {},
+   "prompt_tokens": 1830,
+   "completion_tokens": 29,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd30",
+   "system": "m1_baseline",
+   "answer": "The context provided does not contain information about the association between lower dietary sodium intake and incident osteoporosis or any adjusted hazard ratios related to this topic.",
+   "abstained": true,
+   "reason": "refusal_text",
+   "passages": [
+    "PMC10619268:20",
+    "PMC4968454:6",
+    "PMC6769664:4"
+   ],
+   "cited": [],
+   "top_score": null,
+   "latency_s": 0.9748669000000518,
+   "generate_s": 0.38654719999976805,
+   "timings": {},
+   "prompt_tokens": 1187,
+   "completion_tokens": 31,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd01",
+   "system": "bm25_rag",
+   "answer": "INSUFFICIENT_EVIDENCE",
+   "abstained": true,
+   "reason": "model_insufficient",
+   "passages": [
+    "PMC7912919:13",
+    "PMC8636991:6",
+    "PMC8261940:4",
+    "PMC7912919:15",
+    "PMC7912919:2"
+   ],
+   "cited": [],
+   "top_score": null,
+   "latency_s": 0.9538084000014351,
+   "generate_s": 0.381208400001924,
+   "timings": {
+    "retrieve": 0.007692999999562744,
+    "rerank": 1.9000002794200554e-05,
+    "generate": 0.381208400001924,
+    "total": 0.9538084000014351
+   },
+   "prompt_tokens": 2347,
+   "completion_tokens": 7,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd02",
+   "system": "bm25_rag",
+   "answer": "INSUFFICIENT_EVIDENCE",
+   "abstained": true,
+   "reason": "model_insufficient",
+   "passages": [
+    "PMC7884814:6",
+    "PMC5409715:0",
+    "PMC4789194:0",
+    "PMC4789194:1",
+    "PMC4789194:2"
+   ],
+   "cited": [],
+   "top_score": null,
+   "latency_s": 0.3765430000021297,
+   "generate_s": 0.3258194000009098,
+   "timings": {
+    "retrieve": 0.04947389999870211,
+    "rerank": 1.590000101714395e-05,
+    "generate": 0.3258194000009098,
+    "total": 0.3765430000021297
+   },
+   "prompt_tokens": 1920,
+   "completion_tokens": 7,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd03",
+   "system": "bm25_rag",
+   "answer": "INSUFFICIENT_EVIDENCE",
+   "abstained": true,
+   "reason": "model_insufficient",
+   "passages": [
+    "PMC9921812:3",
+    "PMC9921812:7",
+    "PMC9921812:0",
+    "PMC6769664:13",
+    "PMC9921812:17"
+   ],
+   "cited": [],
+   "top_score": null,
+   "latency_s": 0.4042499000024691,
+   "generate_s": 0.355165399996622,
+   "timings": {
+    "retrieve": 0.04756660000202828,
+    "rerank": 1.7300000763498247e-05,
+    "generate": 0.355165399996622,
+    "total": 0.4042499000024691
+   },
+   "prompt_tokens": 2168,
+   "completion_tokens": 7,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd04",
+   "system": "bm25_rag",
+   "answer": "INSUFFICIENT_EVIDENCE",
+   "abstained": true,
+   "reason": "model_insufficient",
+   "passages": [
+    "PMC9717483:9",
+    "PMC10695267:0",
+    "PMC10232855:5",
+    "PMC5471710:5",
+    "PMC10648284:4"
+   ],
+   "cited": [],
+   "top_score": null,
+   "latency_s": 0.5935960000024352,
+   "generate_s": 0.3129246999997122,
+   "timings": {
+    "retrieve": 0.27939039999910165,
+    "rerank": 1.4299999747890979e-05,
+    "generate": 0.3129246999997122,
+    "total": 0.5935960000024352
+   },
+   "prompt_tokens": 1832,
+   "completion_tokens": 7,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd05",
+   "system": "bm25_rag",
+   "answer": "INSUFFICIENT_EVIDENCE",
+   "abstained": true,
+   "reason": "model_insufficient",
+   "passages": [
+    "PMC8615134:1",
+    "PMC7270463:10",
+    "PMC10699677:8",
+    "PMC9485537:9",
+    "PMC6469868:9"
+   ],
+   "cited": [],
+   "top_score": null,
+   "latency_s": 0.325475000001461,
+   "generate_s": 0.3178912000003038,
+   "timings": {
+    "retrieve": 0.006305599999905098,
+    "rerank": 1.4499997632810846e-05,
+    "generate": 0.3178912000003038,
+    "total": 0.325475000001461
+   },
+   "prompt_tokens": 1916,
+   "completion_tokens": 7,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd06",
+   "system": "bm25_rag",
+   "answer": "INSUFFICIENT_EVIDENCE",
+   "abstained": true,
+   "reason": "model_insufficient",
+   "passages": [
+    "PMC10642815:16",
+    "PMC7575834:9",
+    "PMC10531022:18",
+    "PMC10150583:17",
+    "PMC6263098:4"
+   ],
+   "cited": [],
+   "top_score": null,
+   "latency_s": 0.3448992999983602,
+   "generate_s": 0.2938338999992993,
+   "timings": {
+    "retrieve": 0.04980520000026445,
+    "rerank": 1.6000001778593287e-05,
+    "generate": 0.2938338999992993,
+    "total": 0.3448992999983602
+   },
+   "prompt_tokens": 1698,
+   "completion_tokens": 7,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd07",
+   "system": "bm25_rag",
+   "answer": "INSUFFICIENT_EVIDENCE",
+   "abstained": true,
+   "reason": "model_insufficient",
+   "passages": [
+    "PMC10604152:4",
+    "PMC8776114:6",
+    "PMC10253396:8",
+    "PMC9356071:21",
+    "PMC6291962:12"
+   ],
+   "cited": [],
+   "top_score": null,
+   "latency_s": 0.4085622999991756,
+   "generate_s": 0.35994749999736086,
+   "timings": {
+    "retrieve": 0.04748020000261022,
+    "rerank": 1.349999729427509e-05,
+    "generate": 0.35994749999736086,
+    "total": 0.4085622999991756
+   },
+   "prompt_tokens": 2232,
+   "completion_tokens": 7,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd08",
+   "system": "bm25_rag",
+   "answer": "INSUFFICIENT_EVIDENCE",
+   "abstained": true,
+   "reason": "model_insufficient",
+   "passages": [
+    "PMC6755852:15",
+    "PMC5547526:14",
+    "PMC6805810:2",
+    "PMC6963179:5",
+    "PMC7324770:9"
+   ],
+   "cited": [],
+   "top_score": null,
+   "latency_s": 0.4400654000019131,
+   "generate_s": 0.3820814999999129,
+   "timings": {
+    "retrieve": 0.05663199999980861,
+    "rerank": 1.4299999747890979e-05,
+    "generate": 0.3820814999999129,
+    "total": 0.4400654000019131
+   },
+   "prompt_tokens": 2342,
+   "completion_tokens": 7,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd09",
+   "system": "bm25_rag",
+   "answer": "INSUFFICIENT_EVIDENCE",
+   "abstained": true,
+   "reason": "model_insufficient",
+   "passages": [
+    "PMC8257984:2",
+    "PMC6805810:2",
+    "PMC9457103:1",
+    "PMC8257984:13",
+    "PMC8789924:1"
+   ],
+   "cited": [],
+   "top_score": null,
+   "latency_s": 0.38480499999786844,
+   "generate_s": 0.3369760999994469,
+   "timings": {
+    "retrieve": 0.04652129999885801,
+    "rerank": 1.5100002201506868e-05,
+    "generate": 0.3369760999994469,
+    "total": 0.38480499999786844
+   },
+   "prompt_tokens": 1977,
+   "completion_tokens": 7,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd10",
+   "system": "bm25_rag",
+   "answer": "INSUFFICIENT_EVIDENCE",
+   "abstained": true,
+   "reason": "model_insufficient",
+   "passages": [
+    "PMC6746623:6",
+    "PMC6746623:13",
+    "PMC6746623:0",
+    "PMC6746623:12",
+    "PMC8922535:0"
+   ],
+   "cited": [],
+   "top_score": null,
+   "latency_s": 0.4540746999991825,
+   "generate_s": 0.36600449999968987,
+   "timings": {
+    "retrieve": 0.08686990000205697,
+    "rerank": 1.4299999747890979e-05,
+    "generate": 0.36600449999968987,
+    "total": 0.4540746999991825
+   },
+   "prompt_tokens": 2241,
+   "completion_tokens": 7,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd11",
+   "system": "bm25_rag",
+   "answer": "INSUFFICIENT_EVIDENCE",
+   "abstained": true,
+   "reason": "model_insufficient",
+   "passages": [
+    "PMC6681215:3",
+    "PMC9274122:4",
+    "PMC5529968:0",
+    "PMC4873985:16",
+    "PMC10749739:0"
+   ],
+   "cited": [],
+   "top_score": null,
+   "latency_s": 0.7273928000031447,
+   "generate_s": 0.37697730000218144,
+   "timings": {
+    "retrieve": 0.3491141000013158,
+    "rerank": 1.5199999324977398e-05,
+    "generate": 0.37697730000218144,
+    "total": 0.7273928000031447
+   },
+   "prompt_tokens": 2166,
+   "completion_tokens": 7,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd12",
+   "system": "bm25_rag",
+   "answer": "INSUFFICIENT_EVIDENCE",
+   "abstained": true,
+   "reason": "model_insufficient",
+   "passages": [
+    "PMC10073733:3",
+    "PMC10245321:17",
+    "PMC9274122:4",
+    "PMC9025522:0",
+    "PMC8361319:14"
+   ],
+   "cited": [],
+   "top_score": null,
+   "latency_s": 0.36574540000219713,
+   "generate_s": 0.3580149999979767,
+   "timings": {
+    "retrieve": 0.006405700001778314,
+    "rerank": 1.3299999409355223e-05,
+    "generate": 0.3580149999979767,
+    "total": 0.36574540000219713
+   },
+   "prompt_tokens": 2195,
+   "completion_tokens": 7,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd13",
+   "system": "bm25_rag",
+   "answer": "INSUFFICIENT_EVIDENCE",
+   "abstained": true,
+   "reason": "model_insufficient",
+   "passages": [
+    "PMC10858086:11",
+    "PMC10858086:1",
+    "PMC10858086:10",
+    "PMC10858086:0",
+    "PMC9995446:0"
+   ],
+   "cited": [],
+   "top_score": null,
+   "latency_s": 0.3687363999997615,
+   "generate_s": 0.3187144999974407,
+   "timings": {
+    "retrieve": 0.04868469999928493,
+    "rerank": 2.680000034160912e-05,
+    "generate": 0.3187144999974407,
+    "total": 0.3687363999997615
+   },
+   "prompt_tokens": 1966,
+   "completion_tokens": 7,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd14",
+   "system": "bm25_rag",
+   "answer": "INSUFFICIENT_EVIDENCE",
+   "abstained": true,
+   "reason": "model_insufficient",
+   "passages": [
+    "PMC9582250:13",
+    "PMC10456278:9",
+    "PMC10163139:13",
+    "PMC9562220:7",
+    "PMC10456278:2"
+   ],
+   "cited": [],
+   "top_score": null,
+   "latency_s": 0.5824139999967883,
+   "generate_s": 0.3230498000011721,
+   "timings": {
+    "retrieve": 0.2580050000033225,
+    "rerank": 1.7099999240599573e-05,
+    "generate": 0.3230498000011721,
+    "total": 0.5824139999967883
+   },
+   "prompt_tokens": 1944,
+   "completion_tokens": 7,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd15",
+   "system": "bm25_rag",
+   "answer": "INSUFFICIENT_EVIDENCE",
+   "abstained": true,
+   "reason": "model_insufficient",
+   "passages": [
+    "PMC10232855:9",
+    "PMC10232855:5",
+    "PMC10391888:4",
+    "PMC10961279:2",
+    "PMC11927026:1"
+   ],
+   "cited": [],
+   "top_score": null,
+   "latency_s": 0.5662999999985914,
+   "generate_s": 0.36117790000207606,
+   "timings": {
+    "retrieve": 0.20391820000077132,
+    "rerank": 1.2900000001536682e-05,
+    "generate": 0.36117790000207606,
+    "total": 0.5662999999985914
+   },
+   "prompt_tokens": 2218,
+   "completion_tokens": 7,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd16",
+   "system": "bm25_rag",
+   "answer": "INSUFFICIENT_EVIDENCE",
+   "abstained": true,
+   "reason": "model_insufficient",
+   "passages": [
+    "PMC6018103:12",
+    "PMC10589163:3",
+    "PMC6469868:0",
+    "PMC8520066:11",
+    "PMC6469868:3"
+   ],
+   "cited": [],
+   "top_score": null,
+   "latency_s": 0.5805247999996936,
+   "generate_s": 0.33048650000273483,
+   "timings": {
+    "retrieve": 0.24876380000205245,
+    "rerank": 1.3900000340072438e-05,
+    "generate": 0.33048650000273483,
+    "total": 0.5805247999996936
+   },
+   "prompt_tokens": 2000,
+   "completion_tokens": 7,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd17",
+   "system": "bm25_rag",
+   "answer": "INSUFFICIENT_EVIDENCE",
+   "abstained": true,
+   "reason": "model_insufficient",
+   "passages": [
+    "PMC10457723:10",
+    "PMC10140050:11",
+    "PMC9030787:0",
+    "PMC8681719:0",
+    "PMC10648022:6"
+   ],
+   "cited": [],
+   "top_score": null,
+   "latency_s": 0.4502539999994042,
+   "generate_s": 0.44351910000114003,
+   "timings": {
+    "retrieve": 0.00545340000098804,
+    "rerank": 1.5200002962956205e-05,
+    "generate": 0.44351910000114003,
+    "total": 0.4502539999994042
+   },
+   "prompt_tokens": 2658,
+   "completion_tokens": 7,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd18",
+   "system": "bm25_rag",
+   "answer": "INSUFFICIENT_EVIDENCE",
+   "abstained": true,
+   "reason": "model_insufficient",
+   "passages": [
+    "PMC9921812:28",
+    "PMC10381894:19",
+    "PMC5622943:4",
+    "PMC5622943:7",
+    "PMC10114118:0"
+   ],
+   "cited": [],
+   "top_score": null,
+   "latency_s": 0.4245571000028576,
+   "generate_s": 0.3761945000005653,
+   "timings": {
+    "retrieve": 0.046837699999741744,
+    "rerank": 2.4099997972371057e-05,
+    "generate": 0.3761945000005653,
+    "total": 0.4245571000028576
+   },
+   "prompt_tokens": 2247,
+   "completion_tokens": 7,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd19",
+   "system": "bm25_rag",
+   "answer": "INSUFFICIENT_EVIDENCE",
+   "abstained": true,
+   "reason": "model_insufficient",
+   "passages": [
+    "PMC8249046:19",
+    "PMC8249046:17",
+    "PMC10452812:0",
+    "PMC10377223:7",
+    "PMC7324770:6"
+   ],
+   "cited": [],
+   "top_score": null,
+   "latency_s": 0.4320678999974916,
+   "generate_s": 0.38054990000091493,
+   "timings": {
+    "retrieve": 0.049750899997889064,
+    "rerank": 1.4799999917158857e-05,
+    "generate": 0.38054990000091493,
+    "total": 0.4320678999974916
+   },
+   "prompt_tokens": 2330,
+   "completion_tokens": 7,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd20",
+   "system": "bm25_rag",
+   "answer": "INSUFFICIENT_EVIDENCE",
+   "abstained": true,
+   "reason": "model_insufficient",
+   "passages": [
+    "PMC10377223:7",
+    "PMC7324770:4",
+    "PMC9189265:15",
+    "PMC10253396:3",
+    "PMC7734205:3"
+   ],
+   "cited": [],
+   "top_score": null,
+   "latency_s": 0.4152834000014991,
+   "generate_s": 0.3586791000016092,
+   "timings": {
+    "retrieve": 0.05504120000114199,
+    "rerank": 2.510000194888562e-05,
+    "generate": 0.3586791000016092,
+    "total": 0.4152834000014991
+   },
+   "prompt_tokens": 2164,
+   "completion_tokens": 7,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd21",
+   "system": "bm25_rag",
+   "answer": "INSUFFICIENT_EVIDENCE",
+   "abstained": true,
+   "reason": "model_insufficient",
+   "passages": [
+    "PMC9189265:9",
+    "PMC8885730:4",
+    "PMC9189265:4",
+    "PMC9189265:3",
+    "PMC10457723:10"
+   ],
+   "cited": [],
+   "top_score": null,
+   "latency_s": 0.45629200000257697,
+   "generate_s": 0.4091628000023775,
+   "timings": {
+    "retrieve": 0.04590979999920819,
+    "rerank": 1.340000017080456e-05,
+    "generate": 0.4091628000023775,
+    "total": 0.45629200000257697
+   },
+   "prompt_tokens": 2463,
+   "completion_tokens": 7,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd22",
+   "system": "bm25_rag",
+   "answer": "INSUFFICIENT_EVIDENCE",
+   "abstained": true,
+   "reason": "model_insufficient",
+   "passages": [
+    "PMC6822412:12",
+    "PMC8493041:0",
+    "PMC8493041:1",
+    "PMC5006423:10",
+    "PMC7168336:18"
+   ],
+   "cited": [],
+   "top_score": null,
+   "latency_s": 0.36587299999882816,
+   "generate_s": 0.3133602999987488,
+   "timings": {
+    "retrieve": 0.05115770000338671,
+    "rerank": 1.3599998055724427e-05,
+    "generate": 0.3133602999987488,
+    "total": 0.36587299999882816
+   },
+   "prompt_tokens": 1757,
+   "completion_tokens": 7,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd23",
+   "system": "bm25_rag",
+   "answer": "INSUFFICIENT_EVIDENCE",
+   "abstained": true,
+   "reason": "model_insufficient",
+   "passages": [
+    "PMC8570039:30",
+    "PMC8493041:1",
+    "PMC10219491:11",
+    "PMC8570039:38",
+    "PMC10675857:12"
+   ],
+   "cited": [],
+   "top_score": null,
+   "latency_s": 0.4200300000011339,
+   "generate_s": 0.37028109999664593,
+   "timings": {
+    "retrieve": 0.04822050000075251,
+    "rerank": 1.5200002962956205e-05,
+    "generate": 0.37028109999664593,
+    "total": 0.4200300000011339
+   },
+   "prompt_tokens": 2263,
+   "completion_tokens": 7,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd24",
+   "system": "bm25_rag",
+   "answer": "INSUFFICIENT_EVIDENCE",
+   "abstained": true,
+   "reason": "model_insufficient",
+   "passages": [
+    "PMC5830342:0",
+    "PMC10537529:19",
+    "PMC5964880:13",
+    "PMC7168336:1",
+    "PMC6642575:19"
+   ],
+   "cited": [],
+   "top_score": null,
+   "latency_s": 0.3751451999996789,
+   "generate_s": 0.3245232999979635,
+   "timings": {
+    "retrieve": 0.049266500001976965,
+    "rerank": 2.0899999071843922e-05,
+    "generate": 0.3245232999979635,
+    "total": 0.3751451999996789
+   },
+   "prompt_tokens": 1807,
+   "completion_tokens": 7,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd25",
+   "system": "bm25_rag",
+   "answer": "INSUFFICIENT_EVIDENCE",
+   "abstained": true,
+   "reason": "model_insufficient",
+   "passages": [
+    "PMC6925875:4",
+    "PMC6242826:1",
+    "PMC10033661:1",
+    "PMC6925875:0",
+    "PMC6196281:1"
+   ],
+   "cited": [],
+   "top_score": null,
+   "latency_s": 0.35305529999823193,
+   "generate_s": 0.3044186000006448,
+   "timings": {
+    "retrieve": 0.047357499999634456,
+    "rerank": 1.4099998224992305e-05,
+    "generate": 0.3044186000006448,
+    "total": 0.35305529999823193
+   },
+   "prompt_tokens": 1754,
+   "completion_tokens": 7,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd26",
+   "system": "bm25_rag",
+   "answer": "INSUFFICIENT_EVIDENCE",
+   "abstained": true,
+   "reason": "model_insufficient",
+   "passages": [
+    "PMC10452342:8",
+    "PMC10452342:4",
+    "PMC10452342:3",
+    "PMC7356808:0",
+    "PMC10452342:11"
+   ],
+   "cited": [],
+   "top_score": null,
+   "latency_s": 0.4009723999988637,
+   "generate_s": 0.34898969999994733,
+   "timings": {
+    "retrieve": 0.050737500001559965,
+    "rerank": 1.330000304733403e-05,
+    "generate": 0.34898969999994733,
+    "total": 0.4009723999988637
+   },
+   "prompt_tokens": 2132,
+   "completion_tokens": 7,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd27",
+   "system": "bm25_rag",
+   "answer": "INSUFFICIENT_EVIDENCE",
+   "abstained": true,
+   "reason": "model_insufficient",
+   "passages": [
+    "PMC10706777:0",
+    "PMC10706777:26",
+    "PMC10706777:4",
+    "PMC10706777:35",
+    "PMC9380439:1"
+   ],
+   "cited": [],
+   "top_score": null,
+   "latency_s": 0.39310610000029556,
+   "generate_s": 0.34494079999785754,
+   "timings": {
+    "retrieve": 0.046737800003029406,
+    "rerank": 1.4199998986441642e-05,
+    "generate": 0.34494079999785754,
+    "total": 0.39310610000029556
+   },
+   "prompt_tokens": 2078,
+   "completion_tokens": 7,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd28",
+   "system": "bm25_rag",
+   "answer": "INSUFFICIENT_EVIDENCE",
+   "abstained": true,
+   "reason": "model_insufficient",
+   "passages": [
+    "PMC6928928:27",
+    "PMC7568695:13",
+    "PMC8296897:10",
+    "PMC6928928:26",
+    "PMC7568695:7"
+   ],
+   "cited": [],
+   "top_score": null,
+   "latency_s": 0.35536750000028405,
+   "generate_s": 0.30384069999854546,
+   "timings": {
+    "retrieve": 0.049939399999857415,
+    "rerank": 2.510000194888562e-05,
+    "generate": 0.30384069999854546,
+    "total": 0.35536750000028405
+   },
+   "prompt_tokens": 1738,
+   "completion_tokens": 7,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd29",
+   "system": "bm25_rag",
+   "answer": "INSUFFICIENT_EVIDENCE",
+   "abstained": true,
+   "reason": "model_insufficient",
+   "passages": [
+    "PMC6518454:9",
+    "PMC6518454:8",
+    "PMC6518454:11",
+    "PMC9067972:9",
+    "PMC5000676:15"
+   ],
+   "cited": [],
+   "top_score": null,
+   "latency_s": 0.47534839999934775,
+   "generate_s": 0.4240566000007675,
+   "timings": {
+    "retrieve": 0.0499697000013839,
+    "rerank": 1.6199999663513154e-05,
+    "generate": 0.4240566000007675,
+    "total": 0.47534839999934775
+   },
+   "prompt_tokens": 2696,
+   "completion_tokens": 7,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd30",
+   "system": "bm25_rag",
+   "answer": "INSUFFICIENT_EVIDENCE",
+   "abstained": true,
+   "reason": "model_insufficient",
+   "passages": [
+    "PMC10619268:20",
+    "PMC4968454:6",
+    "PMC6769664:4",
+    "PMC10420964:21",
+    "PMC4968454:18"
+   ],
+   "cited": [],
+   "top_score": null,
+   "latency_s": 0.4279433000010613,
+   "generate_s": 0.3795471000012185,
+   "timings": {
+    "retrieve": 0.047058000000106404,
+    "rerank": 1.4299999747890979e-05,
+    "generate": 0.3795471000012185,
+    "total": 0.4279433000010613
+   },
+   "prompt_tokens": 2235,
+   "completion_tokens": 7,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd01",
+   "system": "full",
+   "answer": "I can't answer this from the indexed literature with enough confidence.",
+   "abstained": true,
+   "reason": "low_score",
+   "passages": [
+    "PMC7912919:2",
+    "PMC8261940:4",
+    "PMC10163139:15",
+    "PMC5673743:8",
+    "PMC7912919:15"
+   ],
+   "cited": [],
+   "top_score": 3.525390625,
+   "latency_s": 9.389866800000163,
+   "generate_s": 0.0,
+   "timings": {
+    "retrieve": 1.3464131000000634,
+    "rerank": 8.042138100001466,
+    "total": 9.389866800000163
+   },
+   "prompt_tokens": 0,
+   "completion_tokens": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd02",
+   "system": "full",
+   "answer": "INSUFFICIENT_EVIDENCE",
+   "abstained": true,
+   "reason": "model_insufficient",
+   "passages": [
+    "PMC4789194:5",
+    "PMC4789194:1",
+    "PMC4789194:0",
+    "PMC4789194:14",
+    "PMC4789194:6"
+   ],
+   "cited": [],
+   "top_score": 13.09375,
+   "latency_s": 0.45023999999830266,
+   "generate_s": 0.34175609999874723,
+   "timings": {
+    "retrieve": 0.07241849999991246,
+    "rerank": 0.03456759999971837,
+    "generate": 0.34175609999874723,
+    "total": 0.45023999999830266
+   },
+   "prompt_tokens": 1810,
+   "completion_tokens": 7,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd03",
+   "system": "full",
+   "answer": "I can't answer this from the indexed literature with enough confidence.",
+   "abstained": true,
+   "reason": "low_score",
+   "passages": [
+    "PMC9356071:6",
+    "PMC7503727:12",
+    "PMC8222987:6",
+    "PMC6769664:13",
+    "PMC7415937:13"
+   ],
+   "cited": [],
+   "top_score": -6.9765625,
+   "latency_s": 0.10132149999844842,
+   "generate_s": 0.0,
+   "timings": {
+    "retrieve": 0.06820710000101826,
+    "rerank": 0.03205499999967287,
+    "total": 0.10132149999844842
+   },
+   "prompt_tokens": 0,
+   "completion_tokens": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd04",
+   "system": "full",
+   "answer": "I can't answer this from the indexed literature with enough confidence.",
+   "abstained": true,
+   "reason": "low_score",
+   "passages": [
+    "PMC10219491:3",
+    "PMC9615143:7",
+    "PMC10695267:0",
+    "PMC9615143:4",
+    "PMC9615143:12"
+   ],
+   "cited": [],
+   "top_score": -13.265625,
+   "latency_s": 0.08547879999969155,
+   "generate_s": 0.0,
+   "timings": {
+    "retrieve": 0.05044659999839496,
+    "rerank": 0.03411219999907189,
+    "total": 0.08547879999969155
+   },
+   "prompt_tokens": 0,
+   "completion_tokens": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd05",
+   "system": "full",
+   "answer": "I can't answer this from the indexed literature with enough confidence.",
+   "abstained": true,
+   "reason": "low_score",
+   "passages": [
+    "PMC8029505:3",
+    "PMC10543802:1",
+    "PMC10543802:6",
+    "PMC8064298:0",
+    "PMC10543802:8"
+   ],
+   "cited": [],
+   "top_score": -0.59765625,
+   "latency_s": 0.08158820000244305,
+   "generate_s": 0.0,
+   "timings": {
+    "retrieve": 0.049871899998834124,
+    "rerank": 0.030780099998082733,
+    "total": 0.08158820000244305
+   },
+   "prompt_tokens": 0,
+   "completion_tokens": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd06",
+   "system": "full",
+   "answer": "I can't answer this from the indexed literature with enough confidence.",
+   "abstained": true,
+   "reason": "low_score",
+   "passages": [
+    "PMC6966996:1",
+    "PMC10219491:12",
+    "PMC10219491:2",
+    "PMC7074374:17",
+    "PMC7074374:18"
+   ],
+   "cited": [],
+   "top_score": -13.4921875,
+   "latency_s": 0.08503070000006119,
+   "generate_s": 0.0,
+   "timings": {
+    "retrieve": 0.05097190000014962,
+    "rerank": 0.03310260000216658,
+    "total": 0.08503070000006119
+   },
+   "prompt_tokens": 0,
+   "completion_tokens": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd07",
+   "system": "full",
+   "answer": "I can't answer this from the indexed literature with enough confidence.",
+   "abstained": true,
+   "reason": "low_score",
+   "passages": [
+    "PMC10604152:4",
+    "PMC10604152:3",
+    "PMC6805810:4",
+    "PMC9356071:21",
+    "PMC10604152:11"
+   ],
+   "cited": [],
+   "top_score": -2.53125,
+   "latency_s": 0.08729920000041602,
+   "generate_s": 0.0,
+   "timings": {
+    "retrieve": 0.05366570000114734,
+    "rerank": 0.03272300000026007,
+    "total": 0.08729920000041602
+   },
+   "prompt_tokens": 0,
+   "completion_tokens": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd08",
+   "system": "full",
+   "answer": "I can't answer this from the indexed literature with enough confidence.",
+   "abstained": true,
+   "reason": "low_score",
+   "passages": [
+    "PMC7324770:9",
+    "PMC7801054:4",
+    "PMC10457723:0",
+    "PMC6963179:5",
+    "PMC6755852:14"
+   ],
+   "cited": [],
+   "top_score": -1.1044921875,
+   "latency_s": 0.08767500000249129,
+   "generate_s": 0.0,
+   "timings": {
+    "retrieve": 0.050510099998064106,
+    "rerank": 0.03621440000279108,
+    "total": 0.08767500000249129
+   },
+   "prompt_tokens": 0,
+   "completion_tokens": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd09",
+   "system": "full",
+   "answer": "I can't answer this from the indexed literature with enough confidence.",
+   "abstained": true,
+   "reason": "low_score",
+   "passages": [
+    "PMC9634582:2",
+    "PMC9634582:14",
+    "PMC9634582:0",
+    "PMC9634582:5",
+    "PMC9634582:10"
+   ],
+   "cited": [],
+   "top_score": -2.5625,
+   "latency_s": 0.08890769999925396,
+   "generate_s": 0.0,
+   "timings": {
+    "retrieve": 0.05395190000126604,
+    "rerank": 0.03392579999854206,
+    "total": 0.08890769999925396
+   },
+   "prompt_tokens": 0,
+   "completion_tokens": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd10",
+   "system": "full",
+   "answer": "I can't answer this from the indexed literature with enough confidence.",
+   "abstained": true,
+   "reason": "low_score",
+   "passages": [
+    "PMC6746623:12",
+    "PMC6746623:2",
+    "PMC6746623:11",
+    "PMC6746623:6",
+    "PMC6746623:13"
+   ],
+   "cited": [],
+   "top_score": 5.33203125,
+   "latency_s": 0.08214740000039455,
+   "generate_s": 0.0,
+   "timings": {
+    "retrieve": 0.04816710000159219,
+    "rerank": 0.0329723999966518,
+    "total": 0.08214740000039455
+   },
+   "prompt_tokens": 0,
+   "completion_tokens": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd11",
+   "system": "full",
+   "answer": "I can't answer this from the indexed literature with enough confidence.",
+   "abstained": true,
+   "reason": "low_score",
+   "passages": [
+    "PMC5529968:1",
+    "PMC9872250:3",
+    "PMC5529968:0",
+    "PMC10069172:12",
+    "PMC9274122:4"
+   ],
+   "cited": [],
+   "top_score": -5.18359375,
+   "latency_s": 0.08453540000118664,
+   "generate_s": 0.0,
+   "timings": {
+    "retrieve": 0.0474727000000712,
+    "rerank": 0.03601680000065244,
+    "total": 0.08453540000118664
+   },
+   "prompt_tokens": 0,
+   "completion_tokens": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd12",
+   "system": "full",
+   "answer": "I can't answer this from the indexed literature with enough confidence.",
+   "abstained": true,
+   "reason": "low_score",
+   "passages": [
+    "PMC5529968:0",
+    "PMC10069172:4",
+    "PMC10073733:3",
+    "PMC9872250:1",
+    "PMC10069172:12"
+   ],
+   "cited": [],
+   "top_score": -11.6328125,
+   "latency_s": 0.08698100000037812,
+   "generate_s": 0.0,
+   "timings": {
+    "retrieve": 0.050621499998669606,
+    "rerank": 0.03509970000231988,
+    "total": 0.08698100000037812
+   },
+   "prompt_tokens": 0,
+   "completion_tokens": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd13",
+   "system": "full",
+   "answer": "INSUFFICIENT_EVIDENCE",
+   "abstained": true,
+   "reason": "model_insufficient",
+   "passages": [
+    "PMC10858086:2",
+    "PMC10858086:10",
+    "PMC10858086:11",
+    "PMC10858086:13",
+    "PMC10858086:6"
+   ],
+   "cited": [],
+   "top_score": 8.1015625,
+   "latency_s": 0.4425513000023784,
+   "generate_s": 0.3596292000001995,
+   "timings": {
+    "retrieve": 0.04676300000210176,
+    "rerank": 0.03472590000092168,
+    "generate": 0.3596292000001995,
+    "total": 0.4425513000023784
+   },
+   "prompt_tokens": 2181,
+   "completion_tokens": 7,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd14",
+   "system": "full",
+   "answer": "I can't answer this from the indexed literature with enough confidence.",
+   "abstained": true,
+   "reason": "low_score",
+   "passages": [
+    "PMC9562220:8",
+    "PMC9582250:13",
+    "PMC9562220:7",
+    "PMC9395980:7",
+    "PMC10163139:13"
+   ],
+   "cited": [],
+   "top_score": -9.90625,
+   "latency_s": 0.08039199999984703,
+   "generate_s": 0.0,
+   "timings": {
+    "retrieve": 0.04899730000033742,
+    "rerank": 0.030435100001341198,
+    "total": 0.08039199999984703
+   },
+   "prompt_tokens": 0,
+   "completion_tokens": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd15",
+   "system": "full",
+   "answer": "I can't answer this from the indexed literature with enough confidence.",
+   "abstained": true,
+   "reason": "low_score",
+   "passages": [
+    "PMC10232855:5",
+    "PMC10232855:9",
+    "PMC11927026:1",
+    "PMC11927026:2",
+    "PMC6174318:2"
+   ],
+   "cited": [],
+   "top_score": -0.88525390625,
+   "latency_s": 0.0813032000005478,
+   "generate_s": 0.0,
+   "timings": {
+    "retrieve": 0.04747479999787174,
+    "rerank": 0.032910600002651336,
+    "total": 0.0813032000005478
+   },
+   "prompt_tokens": 0,
+   "completion_tokens": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd16",
+   "system": "full",
+   "answer": "An exaggerated variability in peak expiratory flow (PEF), specifically a morning-to-evening variability more than 20%, can suggest asthma [1].",
+   "abstained": false,
+   "reason": "answered",
+   "passages": [
+    "PMC6018103:12",
+    "PMC6469868:3",
+    "PMC6469868:0",
+    "PMC9554822:2",
+    "PMC6018103:10"
+   ],
+   "cited": [
+    "PMC6018103:12"
+   ],
+   "top_score": 12.7109375,
+   "latency_s": 0.5998713999979373,
+   "generate_s": 0.5169910000004165,
+   "timings": {
+    "retrieve": 0.05097110000133398,
+    "rerank": 0.029861700000765268,
+    "generate": 0.5169910000004165,
+    "verify": 0.000487299999804236,
+    "total": 0.5998713999979373
+   },
+   "prompt_tokens": 2067,
+   "completion_tokens": 33,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd17",
+   "system": "full",
+   "answer": "INSUFFICIENT_EVIDENCE",
+   "abstained": true,
+   "reason": "model_insufficient",
+   "passages": [
+    "PMC9030787:4",
+    "PMC9030787:3",
+    "PMC9030787:0",
+    "PMC9644514:6",
+    "PMC5109668:13"
+   ],
+   "cited": [],
+   "top_score": 11.921875,
+   "latency_s": 0.4488641000025382,
+   "generate_s": 0.36521410000204924,
+   "timings": {
+    "retrieve": 0.045978999998624204,
+    "rerank": 0.03611529999761842,
+    "generate": 0.36521410000204924,
+    "total": 0.4488641000025382
+   },
+   "prompt_tokens": 2164,
+   "completion_tokens": 7,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd18",
+   "system": "full",
+   "answer": "I can't answer this from the indexed literature with enough confidence.",
+   "abstained": true,
+   "reason": "low_score",
+   "passages": [
+    "PMC5622943:4",
+    "PMC5622943:7",
+    "PMC5622943:10",
+    "PMC5622943:8",
+    "PMC9030787:1"
+   ],
+   "cited": [],
+   "top_score": 4.1875,
+   "latency_s": 0.08802189999914845,
+   "generate_s": 0.0,
+   "timings": {
+    "retrieve": 0.05038609999974142,
+    "rerank": 0.036589099996490404,
+    "total": 0.08802189999914845
+   },
+   "prompt_tokens": 0,
+   "completion_tokens": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd19",
+   "system": "full",
+   "answer": "INSUFFICIENT_EVIDENCE",
+   "abstained": true,
+   "reason": "model_insufficient",
+   "passages": [
+    "PMC8249046:19",
+    "PMC8249046:16",
+    "PMC8249046:17",
+    "PMC10457723:14",
+    "PMC10457723:13"
+   ],
+   "cited": [],
+   "top_score": 8.421875,
+   "latency_s": 0.41999829999986105,
+   "generate_s": 0.3330308000004152,
+   "timings": {
+    "retrieve": 0.050006699999357807,
+    "rerank": 0.035616099998151185,
+    "generate": 0.3330308000004152,
+    "total": 0.41999829999986105
+   },
+   "prompt_tokens": 1973,
+   "completion_tokens": 7,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd20",
+   "system": "full",
+   "answer": "I can't answer this from the indexed literature with enough confidence.",
+   "abstained": true,
+   "reason": "low_score",
+   "passages": [
+    "PMC9189265:15",
+    "PMC8885730:13",
+    "PMC9189265:14",
+    "PMC10452812:5",
+    "PMC7324770:11"
+   ],
+   "cited": [],
+   "top_score": -11.6875,
+   "latency_s": 0.08604980000018259,
+   "generate_s": 0.0,
+   "timings": {
+    "retrieve": 0.05009319999953732,
+    "rerank": 0.034950500001286855,
+    "total": 0.08604980000018259
+   },
+   "prompt_tokens": 0,
+   "completion_tokens": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd21",
+   "system": "full",
+   "answer": "INSUFFICIENT_EVIDENCE",
+   "abstained": true,
+   "reason": "model_insufficient",
+   "passages": [
+    "PMC9189265:9",
+    "PMC9189265:2",
+    "PMC9189265:3",
+    "PMC9189265:13",
+    "PMC9189265:0"
+   ],
+   "cited": [],
+   "top_score": 9.6640625,
+   "latency_s": 0.39246619999903487,
+   "generate_s": 0.30874949999997625,
+   "timings": {
+    "retrieve": 0.04689030000008643,
+    "rerank": 0.0352898000019195,
+    "generate": 0.30874949999997625,
+    "total": 0.39246619999903487
+   },
+   "prompt_tokens": 1832,
+   "completion_tokens": 7,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd22",
+   "system": "full",
+   "answer": "I can't answer this from the indexed literature with enough confidence.",
+   "abstained": true,
+   "reason": "low_score",
+   "passages": [
+    "PMC8493041:1",
+    "PMC9684007:10",
+    "PMC9684007:1",
+    "PMC6822412:12",
+    "PMC9684007:4"
+   ],
+   "cited": [],
+   "top_score": 4.0625,
+   "latency_s": 0.08209969999734312,
+   "generate_s": 0.0,
+   "timings": {
+    "retrieve": 0.04714140000214684,
+    "rerank": 0.034012000000075204,
+    "total": 0.08209969999734312
+   },
+   "prompt_tokens": 0,
+   "completion_tokens": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd23",
+   "system": "full",
+   "answer": "I can't answer this from the indexed literature with enough confidence.",
+   "abstained": true,
+   "reason": "low_score",
+   "passages": [
+    "PMC10537529:14",
+    "PMC8493041:1",
+    "PMC8570039:11",
+    "PMC9810820:1",
+    "PMC10675857:12"
+   ],
+   "cited": [],
+   "top_score": -7.0078125,
+   "latency_s": 0.08831759999884525,
+   "generate_s": 0.0,
+   "timings": {
+    "retrieve": 0.054076700002042344,
+    "rerank": 0.03336159999889787,
+    "total": 0.08831759999884525
+   },
+   "prompt_tokens": 0,
+   "completion_tokens": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd24",
+   "system": "full",
+   "answer": "INSUFFICIENT_EVIDENCE",
+   "abstained": true,
+   "reason": "model_insufficient",
+   "passages": [
+    "PMC10537529:24",
+    "PMC10537529:19",
+    "PMC5830342:2",
+    "PMC7168336:1",
+    "PMC5830342:17"
+   ],
+   "cited": [],
+   "top_score": 8.8984375,
+   "latency_s": 0.38352930000110064,
+   "generate_s": 0.30135059999884106,
+   "timings": {
+    "retrieve": 0.047751900001458125,
+    "rerank": 0.03300440000020899,
+    "generate": 0.30135059999884106,
+    "total": 0.38352930000110064
+   },
+   "prompt_tokens": 1771,
+   "completion_tokens": 7,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd25",
+   "system": "full",
+   "answer": "I can't answer this from the indexed literature with enough confidence.",
+   "abstained": true,
+   "reason": "low_score",
+   "passages": [
+    "PMC6196281:1",
+    "PMC10033661:1",
+    "PMC10436517:1",
+    "PMC6196281:8",
+    "PMC10420964:1"
+   ],
+   "cited": [],
+   "top_score": 2.150390625,
+   "latency_s": 0.08254179999858025,
+   "generate_s": 0.0,
+   "timings": {
+    "retrieve": 0.048137099998712074,
+    "rerank": 0.033375899998645764,
+    "total": 0.08254179999858025
+   },
+   "prompt_tokens": 0,
+   "completion_tokens": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd26",
+   "system": "full",
+   "answer": "I can't answer this from the indexed literature with enough confidence.",
+   "abstained": true,
+   "reason": "low_score",
+   "passages": [
+    "PMC10452342:5",
+    "PMC10452342:1",
+    "PMC10452342:12",
+    "PMC10452342:2",
+    "PMC10452342:7"
+   ],
+   "cited": [],
+   "top_score": 4.11328125,
+   "latency_s": 0.08315750000110711,
+   "generate_s": 0.0,
+   "timings": {
+    "retrieve": 0.0490721999995003,
+    "rerank": 0.03317320000132895,
+    "total": 0.08315750000110711
+   },
+   "prompt_tokens": 0,
+   "completion_tokens": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd27",
+   "system": "full",
+   "answer": "I can't answer this from the indexed literature with enough confidence.",
+   "abstained": true,
+   "reason": "low_score",
+   "passages": [
+    "PMC10706777:4",
+    "PMC10706777:26",
+    "PMC10706777:1",
+    "PMC10706777:35",
+    "PMC10706777:27"
+   ],
+   "cited": [],
+   "top_score": 4.984375,
+   "latency_s": 0.0805698999974993,
+   "generate_s": 0.0,
+   "timings": {
+    "retrieve": 0.046769300002779346,
+    "rerank": 0.032869999999093125,
+    "total": 0.0805698999974993
+   },
+   "prompt_tokens": 0,
+   "completion_tokens": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd28",
+   "system": "full",
+   "answer": "INSUFFICIENT_EVIDENCE",
+   "abstained": true,
+   "reason": "model_insufficient",
+   "passages": [
+    "PMC6928928:27",
+    "PMC6928928:26",
+    "PMC7568695:13",
+    "PMC7415937:31",
+    "PMC7568695:7"
+   ],
+   "cited": [],
+   "top_score": 14.078125,
+   "latency_s": 0.3801947000029031,
+   "generate_s": 0.297247000002244,
+   "timings": {
+    "retrieve": 0.049247299997659866,
+    "rerank": 0.03221259999918402,
+    "generate": 0.297247000002244,
+    "total": 0.3801947000029031
+   },
+   "prompt_tokens": 1739,
+   "completion_tokens": 7,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd29",
+   "system": "full",
+   "answer": "I can't answer this from the indexed literature with enough confidence.",
+   "abstained": true,
+   "reason": "low_score",
+   "passages": [
+    "PMC9713074:6",
+    "PMC9713074:7",
+    "PMC9713074:4",
+    "PMC10169890:15",
+    "PMC9713074:12"
+   ],
+   "cited": [],
+   "top_score": -4.8125,
+   "latency_s": 0.08739599999898928,
+   "generate_s": 0.0,
+   "timings": {
+    "retrieve": 0.04889259999981732,
+    "rerank": 0.03743399999802932,
+    "total": 0.08739599999898928
+   },
+   "prompt_tokens": 0,
+   "completion_tokens": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "id": "nd30",
+   "system": "full",
+   "answer": "I can't answer this from the indexed literature with enough confidence.",
+   "abstained": true,
+   "reason": "low_score",
+   "passages": [
+    "PMC6670135:23",
+    "PMC10619268:20",
+    "PMC10648345:10",
+    "PMC6670210:4",
+    "PMC10619268:21"
+   ],
+   "cited": [],
+   "top_score": -4.30859375,
+   "latency_s": 0.08152049999989686,
+   "generate_s": 0.0,
+   "timings": {
+    "retrieve": 0.04533550000269315,
+    "rerank": 0.03511100000105216,
+    "total": 0.08152049999989686
+   },
+   "prompt_tokens": 0,
+   "completion_tokens": 0,
+   "cost_usd": 0.0
+  }
+ ]
+}
