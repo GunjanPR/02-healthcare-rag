@@ -1,0 +1,68 @@
+{
+ "run": "labels_check_judge_q.json",
+ "scorer": "judge_q",
+ "n": 88,
+ "agreement": 0.875,
+ "kappa": 0.45124716553287986,
+ "reference_true_matched": "71/78",
+ "reference_false_matched": "6/10",
+ "manual_rate": 0.8863636363636364,
+ "judge_rate": 0.8522727272727273,
+ "disagreements": [
+  {
+   "id": "q012",
+   "manual": true,
+   "judge": false
+  },
+  {
+   "id": "q044",
+   "manual": false,
+   "judge": true
+  },
+  {
+   "id": "q054",
+   "manual": true,
+   "judge": false
+  },
+  {
+   "id": "q072",
+   "manual": false,
+   "judge": true
+  },
+  {
+   "id": "q098",
+   "manual": false,
+   "judge": true
+  },
+  {
+   "id": "q101",
+   "manual": true,
+   "judge": false
+  },
+  {
+   "id": "q104",
+   "manual": true,
+   "judge": false
+  },
+  {
+   "id": "q105",
+   "manual": true,
+   "judge": false
+  },
+  {
+   "id": "q110",
+   "manual": true,
+   "judge": false
+  },
+  {
+   "id": "q126",
+   "manual": false,
+   "judge": true
+  },
+  {
+   "id": "q134",
+   "manual": true,
+   "judge": false
+  }
+ ]
+}

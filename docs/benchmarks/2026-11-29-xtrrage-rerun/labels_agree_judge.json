@@ -1,0 +1,58 @@
+{
+ "run": "labels_check_judge.json",
+ "scorer": "judge",
+ "n": 88,
+ "agreement": 0.8977272727272727,
+ "kappa": 0.5510204081632653,
+ "reference_true_matched": "72/78",
+ "reference_false_matched": "7/10",
+ "manual_rate": 0.8863636363636364,
+ "judge_rate": 0.8522727272727273,
+ "disagreements": [
+  {
+   "id": "q044",
+   "manual": false,
+   "judge": true
+  },
+  {
+   "id": "q089",
+   "manual": true,
+   "judge": false
+  },
+  {
+   "id": "q093",
+   "manual": true,
+   "judge": false
+  },
+  {
+   "id": "q098",
+   "manual": false,
+   "judge": true
+  },
+  {
+   "id": "q104",
+   "manual": true,
+   "judge": false
+  },
+  {
+   "id": "q105",
+   "manual": true,
+   "judge": false
+  },
+  {
+   "id": "q114",
+   "manual": true,
+   "judge": false
+  },
+  {
+   "id": "q126",
+   "manual": false,
+   "judge": true
+  },
+  {
+   "id": "q134",
+   "manual": true,
+   "judge": false
+  }
+ ]
+}

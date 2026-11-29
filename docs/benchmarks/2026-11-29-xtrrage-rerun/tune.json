@@ -1,0 +1,6 @@
+{
+ "threshold": 6.4345703125,
+ "balanced_accuracy": 1.0,
+ "answerable_kept": 1.0,
+ "unanswerable_refused": 1.0
+}

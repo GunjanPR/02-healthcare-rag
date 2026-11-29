@@ -1,0 +1,73 @@
+{
+ "run": "labels_check_claims.json",
+ "scorer": "claims",
+ "n": 88,
+ "agreement": 0.8636363636363636,
+ "kappa": 0.37735849056603793,
+ "reference_true_matched": "71/78",
+ "reference_false_matched": "5/10",
+ "manual_rate": 0.8863636363636364,
+ "judge_rate": 0.8636363636363636,
+ "disagreements": [
+  {
+   "id": "q002",
+   "manual": true,
+   "judge": false
+  },
+  {
+   "id": "q008",
+   "manual": true,
+   "judge": false
+  },
+  {
+   "id": "q014",
+   "manual": false,
+   "judge": true
+  },
+  {
+   "id": "q035",
+   "manual": true,
+   "judge": false
+  },
+  {
+   "id": "q038",
+   "manual": true,
+   "judge": false
+  },
+  {
+   "id": "q044",
+   "manual": false,
+   "judge": true
+  },
+  {
+   "id": "q078",
+   "manual": false,
+   "judge": true
+  },
+  {
+   "id": "q098",
+   "manual": false,
+   "judge": true
+  },
+  {
+   "id": "q105",
+   "manual": true,
+   "judge": false
+  },
+  {
+   "id": "q126",
+   "manual": false,
+   "judge": true
+  },
+  {
+   "id": "q132",
+   "manual": true,
+   "judge": false
+  },
+  {
+   "id": "q134",
+   "manual": true,
+   "judge": false
+  }
+ ]
+}
