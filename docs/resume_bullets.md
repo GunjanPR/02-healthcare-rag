@@ -7,13 +7,15 @@ RTX 5070 Ti desktop on 2026-11-27). Keep the qualifiers if you shorten a bullet.
 
 ## Final bullets (XYZ format)
 
-Written as "accomplished X, as measured by Y, by doing Z", strongest first. Every number comes
-from the README or the detailed bullets below, as measured on main on 2026-11-29.
+Written as "accomplished X, as measured by Y, by doing Z", strongest first. Every number was
+measured on one desktop, XTRRAGE (AMD Ryzen 7 9800X3D, RTX 5070 Ti 16 GB), with each before and
+after run on that same machine (re-runs of 2026-11-27 and 2026-11-29). Older laptop numbers in the
+detailed bullets below are kept for history only.
 
-- Improved retrieval **NDCG@10 by 24% (0.592 → 0.734, paired 95% CI +0.08 to +0.21)** and Recall@5 from 0.717 to 0.891 against BM25 on 92 held-out questions, by building hybrid BM25 + dense retrieval with MedCPT reranking in a LangGraph RAG service over 500 PubMed Central articles.
-- Raised held-out answer accuracy **from 81.5% to 87.0%**, by building a reproducible 159-question evaluation harness (recall@k, MRR, NDCG, citation accuracy, abstention, paired bootstrap CIs) and adding a citation-repair step found through dev-split error analysis.
-- Showed one-word LLM-as-judge faithfulness scores were unreliable (**kappa 0.58 against 88 blind reference labels, not the 0.83 a 20-item audit suggested; a same-family judge caught 0 of 4 unfaithful answers**), by running a judge-calibration study with sentence-level, LLM-generated reference labels.
-- Served cited answers at **0.57 s p50 / 0.86 s p95 end to end on an RTX 5070 Ti, at $0 per query**, by routing all inference through a self-built gateway and tracing each request across both services with OpenTelemetry, Jaeger, Prometheus and Grafana.
+- Improved retrieval **NDCG@10 by 21% (0.601 → 0.729, paired 95% CI +0.067 to +0.195)** and Recall@5 from 0.728 to 0.891 against BM25 on 92 held-out questions, by building hybrid BM25 + dense retrieval with MedCPT reranking in a LangGraph RAG service over 500 PubMed Central articles.
+- Showed one-word LLM-as-judge faithfulness scores could not be trusted on their own (**best judge kappa 0.55 against 88 blind reference labels, claim-by-claim 0.38, and a same-family judge caught 0 of 4 unfaithful answers**), by running a judge-calibration study with sentence-level, LLM-generated reference labels.
+- Raised held-out answer accuracy **from 82.6% to 85.9%** with a 3B generator, by building a reproducible 159-question evaluation harness (recall@k, MRR, NDCG, citation accuracy, abstention, paired bootstrap CIs) and adding a citation-repair turn found through dev-split error analysis.
+- Served cited answers at **0.57 s p50 / 0.86 s p95 end to end at $0 per query**, by routing all inference through a self-built gateway and tracing each request across both services with OpenTelemetry, Jaeger, Prometheus and Grafana.
 
 ## Detailed bullets and sources
 

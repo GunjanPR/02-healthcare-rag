@@ -4,6 +4,20 @@ Grounded question answering and summarization over PubMed Central Open Access li
 
 > Part of the Live Projects portfolio. See [SHARED_STANDARDS.md](../SHARED_STANDARDS.md) for conventions and the milestone definition of done.
 
+## Re-measured on one desktop (2026-11-29)
+
+Every before/after below was run on the same machine in one session (AMD Ryzen 7 9800X3D, RTX 5070 Ti 16 GB, Ollama 0.40.19); the "before" code is the original commit, checked out and run there. Details: [summary.md](docs/benchmarks/2026-11-29-xtrrage-rerun/summary.md).
+
+| Metric | Before | After |
+|---|---|---|
+| NDCG@10, BM25 → hybrid + MedCPT (92 test questions) | 0.601 | **0.729** (CI +0.067 to +0.195) |
+| Recall@5 | 0.728 | **0.891** |
+| Answer accuracy, llama3.2, citation repair off → on | 82.6% | **85.9%** |
+| Judge kappa vs 88 reference labels: one-word / claim-by-claim | - | **0.55 / 0.38** |
+| Same-family judge: unfaithful answers caught | - | **0 of 4** |
+
+The citation-repair gain is smaller than on the laptop (+3.3 vs +5.5 points) because llama3.2 left fewer answers uncited on this GPU and Ollama version.
+
 ## Overview
 
 Researchers need answers they can check against the literature. This system ingests the
