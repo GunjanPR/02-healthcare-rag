@@ -5,6 +5,19 @@ the README or `docs/benchmarks/` (test split; 2026-10-03 for retrieval, 2026-10-
 qwen2.5:7b generator and reference labels; RTX 4050 laptop GPU held to 20 W, re-run on an
 RTX 5070 Ti desktop on 2026-11-27). Keep the qualifiers if you shorten a bullet.
 
+## Final bullets (XYZ format)
+
+Written as "accomplished X, as measured by Y, by doing Z", strongest first. Every number comes
+from the README or the detailed bullets below, as measured on main on 2026-11-29.
+
+- Improved retrieval **NDCG@10 by 24% (0.592 → 0.734, paired 95% CI +0.08 to +0.21)** and Recall@5 from 0.717 to 0.891 against BM25 on 92 held-out questions, by building hybrid BM25 + dense retrieval with MedCPT reranking in a LangGraph RAG service over 500 PubMed Central articles.
+- Raised held-out answer accuracy **from 81.5% to 87.0%**, by building a reproducible 159-question evaluation harness (recall@k, MRR, NDCG, citation accuracy, abstention, paired bootstrap CIs) and adding a citation-repair step found through dev-split error analysis.
+- Showed one-word LLM-as-judge faithfulness scores were unreliable (**kappa 0.58 against 88 blind reference labels, not the 0.83 a 20-item audit suggested; a same-family judge caught 0 of 4 unfaithful answers**), by running a judge-calibration study with sentence-level, LLM-generated reference labels.
+- Served cited answers at **0.57 s p50 / 0.86 s p95 end to end at $0 per query**, by routing all inference through a self-built gateway and tracing each request across both services with OpenTelemetry, Jaeger, Prometheus and Grafana.
+
+## Detailed bullets and sources
+
+
 ## Recommended bullets (pick 2–3)
 
 - Built a citation-grounded medical RAG service over 500 PubMed Central articles
